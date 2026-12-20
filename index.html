@@ -113,7 +113,7 @@
               <span class="cell-kicker">01.2 // Direction</span>
               <h3>Interests, Work Style &amp; Career Goal</h3>
               <ul class="dash-list">
-                <li><strong>Computing Interests:</strong> Cloud computing platforms (AWS and Azure), backend API architecture, and protecting sensitive user data once an app moves off `localhost` onto the internet.</li>
+                <li><strong>Computing Interests:</strong> Cloud computing platforms (AWS and Azure), backend API architecture, and protecting sensitive user data once an app moves off <code>localhost</code> onto the internet.</li>
                 <li><strong>Work That Interests Me:</strong> Hands-on infrastructure and security engineering. I prefer configuring how services, APIs, and databases safely talk to each other in production rather than purely polishing UI screens or doing passive helpdesk ticket triage.</li>
                 <li><strong>Initial Career Aspiration:</strong> Start in a junior cloud or backend/security engineering role in Malaysia after my SMSKPP industrial training, then grow into a certified <strong>Cloud Security Engineer</strong>.</li>
               </ul>
@@ -124,7 +124,7 @@
               <h3>Existing Technical Skills</h3>
               <ul class="dash-list">
                 <li><strong>Java &amp; Flutter (Dart):</strong> Object-oriented programming, cross-platform mobile apps, role-based route guards, and client-server workflows (applied in <em>UniEats</em> and <em>CookMatcher</em>).</li>
-                <li><strong>Web &amp; API Development (React + Python FastAPI):</strong> REST API endpoints, `PBKDF2-HMAC-SHA256` password hashing, `HS256 JWT` authentication, and permission-scoped invite tokens built for my FYP <em>MomWell</em>.</li>
+                <li><strong>Web &amp; API Development (React + Python FastAPI):</strong> REST API endpoints, <code>PBKDF2-HMAC-SHA256</code> password hashing, <code>HS256 JWT</code> authentication, and permission-scoped invite tokens built for my FYP <em>MomWell</em>.</li>
                 <li><strong>MySQL &amp; SQL:</strong> Multi-table relational schema design (10-table schema in <em>MomWell</em>), joins, reference-integrity validation, and parameterized queries to block SQL injection.</li>
                 <li><strong>Network &amp; Cloud Security Concepts:</strong> Analysing Zero Trust Network Access (ZTNA), Cloud WAF rules, microsegmentation, and ephemeral cloud storage in CSA30203.</li>
               </ul>
@@ -375,7 +375,7 @@
               <span class="cell-kicker">03.2 // Personal Fit</span>
               <h3>How It Connects to My Projects</h3>
               <p>
-                Building my FYP <strong>MomWell</strong> (which handles maternal anxiety screenings and private daily reflections) and <strong>UniEats</strong> made me think seriously about what happens once an app leaves `localhost`. If a health or ordering app goes live in the cloud, one misconfigured storage bucket or exposed database port puts real people’s personal records at risk.
+                Building my FYP <strong>MomWell</strong> (which handles maternal anxiety screenings and private daily reflections) and <strong>UniEats</strong> made me think seriously about what happens once an app leaves <code>localhost</code>. If a health or ordering app goes live in the cloud, one misconfigured storage bucket or exposed database port puts real people’s personal records at risk.
               </p>
               <p>
                 Our CSA30203 case study on the <strong>Zellis MOVEit Transfer</strong> breach drove that home too: replacing a single exposed server with Cloud WAF, ZTNA, and auto-expiring cloud storage buckets showed me how cloud design directly limits blast radius.
@@ -523,7 +523,7 @@
               <span class="cell-kicker">05.2 // Where I Fall Short Today</span>
               <h3>Honest Assessment of My Gaps</h3>
               <p>
-                Comparing my profile against Cloud Security Engineer listings on JobStreet and LinkedIn Malaysia, my biggest gap is moving from `localhost` development to live public cloud infrastructure. My apps currently run locally during development; I still lack hands-on practice configuring AWS VPC subnets, authoring production JSON IAM policies, provisioning via Terraform, or monitoring CloudTrail logs, and I hold no industry certifications yet.
+                Comparing my profile against Cloud Security Engineer listings on JobStreet and LinkedIn Malaysia, my biggest gap is moving from <code>localhost</code> development to live public cloud infrastructure. My apps currently run locally during development; I still lack hands-on practice configuring AWS VPC subnets, authoring production JSON IAM policies, provisioning via Terraform, or monitoring CloudTrail logs, and I hold no industry certifications yet.
               </p>
             </div>
           </div>
@@ -550,7 +550,7 @@
                 <tr>
                   <td><strong>Authentication, RBAC &amp; Privacy Boundaries</strong></td>
                   <td>Intermediate</td>
-                  <td>Implemented `PBKDF2-HMAC-SHA256`, `HS256 JWT`, &amp; scoped family invite tokens in <em>MomWell</em>; route guards in <em>CookMatcher</em></td>
+                  <td>Implemented <code>PBKDF2-HMAC-SHA256</code>, <code>HS256 JWT</code>, &amp; scoped family invite tokens in <em>MomWell</em>; route guards in <em>CookMatcher</em></td>
                   <td><span class="gap-tag minor">Minor</span></td>
                   <td>Bridge app-level JWT auth to cloud-level IAM, OAuth2/OIDC identity federation, and secrets managers.</td>
                 </tr>
@@ -578,14 +578,14 @@
                 <tr>
                   <td><strong>Public Cloud Platforms &amp; IAM (AWS / Azure)</strong></td>
                   <td>Beginner</td>
-                  <td>Apps currently run on local dev servers (`localhost:8000` / `5173`); minimal live AWS console setup</td>
+                  <td>Apps currently run on local dev servers (<code>localhost:8000</code> / <code>5173</code>); minimal live AWS console setup</td>
                   <td><span class="gap-tag major">Major</span></td>
                   <td>Deploy live workloads in AWS Free Tier (<code>ap-southeast-5</code>) and write least-privilege IAM policies.</td>
                 </tr>
                 <tr>
                   <td><strong>Infrastructure as Code (IaC) &amp; Containers</strong></td>
                   <td>Beginner</td>
-                  <td>Local PowerShell startup scripts (`start-dev.ps1`); no Docker hardening or Terraform yet</td>
+                  <td>Local PowerShell startup scripts (<code>start-dev.ps1</code>); no Docker hardening or Terraform yet</td>
                   <td><span class="gap-tag major">Major</span></td>
                   <td>Containerize FastAPI/MySQL with Docker, learn Terraform basics, and scan IaC with Checkov.</td>
                 </tr>
@@ -670,7 +670,7 @@
                 </tr>
                 <tr>
                   <td><strong>3. Deploy &amp; Cloud-Harden My FYP (<em>MomWell</em>)</strong></td>
-                  <td>Move <em>MomWell</em> (React + FastAPI + MySQL) off `localhost` into a cloud test environment with HTTPS/TLS, private DB subnetting, environment-managed JWT secrets, and PDPA privacy checks.</td>
+                  <td>Move <em>MomWell</em> (React + FastAPI + MySQL) off <code>localhost</code> into a cloud test environment with HTTPS/TLS, private DB subnetting, environment-managed JWT secrets, and PDPA privacy checks.</td>
                   <td>Cloud deployment &amp; security verification section in my FYP thesis + live architecture demo for UniSZA assessors.</td>
                   <td>Months 4 – 8<br /><small>(Sem 6 – FYP Completion)</small></td>
                 </tr>
@@ -743,7 +743,7 @@
               <div>
                 <h3>Which of my existing skills could help me enter this career?</h3>
                 <p>
-                  My strongest advantage is hands-on full-stack and mobile development across <strong>Java, Flutter, Python FastAPI, React, and MySQL</strong>. Building <strong>MomWell</strong> already pushed me to implement `PBKDF2-HMAC-SHA256` password hashing, `HS256 JWT` tokens, audit logs, and strict privacy scopes so family members cannot view a mother’s private clinical scores, while <strong>CookMatcher</strong> gave me discipline in role guards and formal software testing. Pairing that builder experience with teamwork from our UniSZA group projects gives me a practical foundation to work alongside engineering teams in a junior cloud role.
+                  My strongest advantage is hands-on full-stack and mobile development across <strong>Java, Flutter, Python FastAPI, React, and MySQL</strong>. Building <strong>MomWell</strong> already pushed me to implement <code>PBKDF2-HMAC-SHA256</code> password hashing, <code>HS256 JWT</code> tokens, audit logs, and strict privacy scopes so family members cannot view a mother’s private clinical scores, while <strong>CookMatcher</strong> gave me discipline in role guards and formal software testing. Pairing that builder experience with teamwork from our UniSZA group projects gives me a practical foundation to work alongside engineering teams in a junior cloud role.
                 </p>
               </div>
             </article>
@@ -753,7 +753,7 @@
               <div>
                 <h3>What is my most important competency gap?</h3>
                 <p>
-                  Honestly, my biggest gap is <strong>hands-on public cloud infrastructure and IAM experience</strong>. Right now, even though <em>MomWell</em> has solid application-level auth and database structure, I still run it locally on `127.0.0.1:8000` and `localhost:5173` rather than inside a hardened AWS VPC provisioned with Terraform and monitored by CloudTrail. Seeing that gap clearly in Semester 5 is helpful because I still have Semester 6 and my industrial training ahead of me to practice deploying my own apps securely in the cloud before graduating.
+                  Honestly, my biggest gap is <strong>hands-on public cloud infrastructure and IAM experience</strong>. Right now, even though <em>MomWell</em> has solid application-level auth and database structure, I still run it locally on <code>127.0.0.1:8000</code> and <code>localhost:5173</code> rather than inside a hardened AWS VPC provisioned with Terraform and monitored by CloudTrail. Seeing that gap clearly in Semester 5 is helpful because I still have Semester 6 and my industrial training ahead of me to practice deploying my own apps securely in the cloud before graduating.
                 </p>
               </div>
             </article>
