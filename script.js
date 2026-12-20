@@ -76,4 +76,35 @@ document.addEventListener('DOMContentLoaded', () => {
       window.print();
     });
   }
+
+  // 5. Minimal Lightbox for Certificates & Project Figures
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = document.getElementById('lightboxImg');
+  const lightboxTitle = document.getElementById('lightboxTitle');
+  const lightboxClose = document.getElementById('lightboxClose');
+  const plates = document.querySelectorAll('.plate-media[data-full]');
+
+  const closeLightbox = () => {
+    if (lightbox) lightbox.classList.remove('open');
+  };
+
+  plates.forEach((el) => {
+    el.addEventListener('click', () => {
+      if (!lightbox || !lightboxImg || !lightboxTitle) return;
+      lightboxImg.src = el.getAttribute('data-full');
+      lightboxImg.alt = el.getAttribute('data-title') || 'Evidence preview';
+      lightboxTitle.textContent = el.getAttribute('data-title') || 'Evidence Preview';
+      lightbox.classList.add('open');
+    });
+  });
+
+  if (lightboxClose) lightboxClose.addEventListener('click', closeLightbox);
+  if (lightbox) {
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+  }
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeLightbox();
+  });
 });
