@@ -3,886 +3,897 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Adam Najmy Bin Mohd Azhan (083418) | Cloud Security Career E-Portfolio — CSA30203</title>
-  <meta name="description" content="Individual Career & Network Security E-Portfolio by Adam Najmy Bin Mohd Azhan (083418), Bachelor of Computer Science (Software Development) (SMSKPP), Universiti Sultan Zainal Abidin (UniSZA)." />
+  <title>Adam Najmy (083418) — Cloud Security Career E-Portfolio</title>
+  <meta name="description" content="CSA30203 Individual E-Portfolio by Adam Najmy Bin Mohd Azhan (083418), Year 3 Software Development (SMSKPP) at Universiti Sultan Zainal Abidin (UniSZA)." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- Reading Progress Indicator -->
-  <div class="progress-bar" id="progressBar"></div>
+  <div class="reading-rule" id="readingRule"></div>
 
-  <!-- Sticky Navigation -->
-  <nav class="navbar" aria-label="Primary Navigation">
-    <div class="nav-inner">
-      <a href="#top" class="brand">
-        <span class="brand-badge">AN</span>
-        <span>Adam Najmy · 083418</span>
+  <!-- Top Sticky Masthead -->
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a href="#top" class="masthead-id">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>Adam Najmy / 083418</span>
       </a>
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle Menu">☰ Sections</button>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#section-a">a) Profile</a></li>
-        <li><a href="#section-b">b) 3 Careers</a></li>
-        <li><a href="#section-c">c) Cloud Security</a></li>
-        <li><a href="#section-d">d) Future</a></li>
-        <li><a href="#section-e">e) Skills &amp; Gaps</a></li>
-        <li><a href="#section-f">f) Dev Plan</a></li>
-        <li><a href="#section-g">g) Reflection</a></li>
-        <li><a href="#section-h">h) Evidence &amp; Refs</a></li>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle Sections">Index ▾</button>
+
+      <ul class="masthead-nav" id="navList">
+        <li><a href="#section-a">01.Profile</a></li>
+        <li><a href="#section-b">02.Careers</a></li>
+        <li><a href="#section-c">03.Cloud Sec</a></li>
+        <li><a href="#section-d">04.Outlook</a></li>
+        <li><a href="#section-e">05.Gaps</a></li>
+        <li><a href="#section-f">06.Plan</a></li>
+        <li><a href="#section-g">07.Reflection</a></li>
+        <li><a href="#section-h">08.Evidence</a></li>
       </ul>
-    </div>
-  </nav>
 
-  <!-- Hero Section -->
-  <header class="hero" id="top">
-    <div class="container hero-grid">
-      <div>
-        <div class="eyebrow-row">
-          <span class="pill">CSA30203 Special Topics in Computer Network Security</span>
-          <span class="pill emerald">Individual E-Portfolio (20%)</span>
-        </div>
-        <h1>
-          From Software Development to <span class="gradient-text">Cloud Security Engineering</span>
-        </h1>
-        <p class="hero-subtitle">
-          Evaluating how my foundation in <strong>Java, Flutter, and SQL</strong> as a Year 3 Software Development student at <strong>UniSZA</strong> bridges into securing Malaysia’s rapidly expanding cloud infrastructure.
-        </p>
-        <div class="hero-actions">
-          <a href="#section-c" class="btn btn-primary">Explore Selected Career →</a>
-          <a href="https://www.linkedin.com/in/adam-najmy-042b30454/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
-            LinkedIn Profile ↗
-          </a>
-          <button type="button" id="printPortfolioBtn" class="btn btn-outline">
-            Save / Print PDF
-          </button>
-        </div>
-      </div>
-
-      <aside class="profile-card" aria-label="Student Profile Summary">
-        <div class="profile-header">
-          <div class="avatar-circle">AN</div>
-          <div>
-            <h2 style="font-size: 1.12rem; font-weight: 800;">Adam Najmy Bin Mohd Azhan</h2>
-            <p style="color: var(--accent-cyan); font-size: 0.86rem; font-weight: 600;">Matric No: 083418</p>
-          </div>
-        </div>
-        <ul class="profile-meta">
-          <li><span class="label">University</span><span class="val">UniSZA, Malaysia</span></li>
-          <li><span class="label">Programme</span><span class="val">B.CompSc (Software Dev) · SMSKPP</span></li>
-          <li><span class="label">Academic Standing</span><span class="val">Year 3, Semester 5</span></li>
-          <li><span class="label">Core Stack</span><span class="val">Java · Flutter · SQL</span></li>
-          <li><span class="label">Target Pathway</span><span class="val" style="color: #34d399;">Cloud Security Engineer</span></li>
-        </ul>
-      </aside>
+      <button type="button" id="printPortfolioBtn" class="print-trigger">Print / PDF</button>
     </div>
   </header>
 
-  <main>
-    <!-- ====================================================================
-         SECTION (a): My Academic Background, Interests and Career Direction
-         ==================================================================== -->
-    <section class="section" id="section-a">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">Section (a)</span>
-          <h2 class="section-title">My Academic Background, Interests &amp; Career Direction</h2>
-          <p class="section-desc">
-            A professional overview of my academic training at Universiti Sultan Zainal Abidin (UniSZA), technical toolkit, software projects, and motivation for pursuing a cloud-focused security career.
+  <div class="sheet" id="top">
+    <!-- Asymmetric Swiss Editorial Hero -->
+    <section class="hero-band" aria-label="Introduction">
+      <div class="hero-main">
+        <div>
+          <div class="mono-kicker">
+            <span class="accent-label">CSA30203</span>
+            <span>/</span>
+            <span>Special Topics in Computer Network Security</span>
+            <span>/</span>
+            <span>Individual E-Portfolio (20%)</span>
+          </div>
+          <h1 class="hero-title">
+            Moving from Software Development into <em>Cloud Security Engineering.</em>
+          </h1>
+          <p class="hero-lead">
+            I am a third-year Software Development student at UniSZA working mostly with Java, Flutter, and SQL. This portfolio maps out how the apps I already build connect to cloud network security, where my real skill gaps are right now, and my plan to close them before graduating.
           </p>
         </div>
 
-        <div class="grid-2">
-          <article class="card highlight-cyan">
-            <h3>Professional Introduction &amp; Academic Background</h3>
-            <p>
-              I am <strong>Adam Najmy Bin Mohd Azhan (083418)</strong>, currently a <strong>3rd-Year, Semester 5</strong> undergraduate enrolled in the <em>Sarjana Muda Sains Komputer (Pembangunan Perisian) dengan Kepujian</em> (<strong>SMSKPP</strong> — Bachelor of Computer Science in Software Development with Honours) at <strong>Universiti Sultan Zainal Abidin (UniSZA)</strong>, Terengganu, Malaysia.
-            </p>
-            <p>
-              Across five semesters of software engineering training, I have built practical applications ranging from mobile ordering systems (<strong>UniEats</strong>) to my ongoing Final Year Project, <strong>Pandora’s Box (Safe Version)</strong>, while studying how real-world enterprise breaches occur and are mitigated in <strong>CSA30203 Special Topics in Computer Network Security</strong>.
-            </p>
-          </article>
-
-          <article class="card highlight-indigo">
-            <h3>Computing Interests &amp; Preferred Type of Work</h3>
-            <ul class="clean-list">
-              <li><strong>Computing Areas of Interest:</strong> Cloud computing architectures (AWS / Azure), mobile-to-cloud backend ecosystems, secure cloud storage, and software-defined network defense.</li>
-              <li><strong>Type of Work That Interests Me:</strong> Hands-on architectural and engineering work—deploying, connecting, and hardening the cloud infrastructure that modern applications rely on, rather than writing isolated UI screens or doing repetitive manual ticket triage.</li>
-              <li><strong>Initial Career Aspiration:</strong> Enter Malaysia’s cloud technology sector (upon completing my upcoming industrial training and SMSKPP degree) as a Junior Cloud / Cloud Security Engineer and progress into a certified <strong>Cloud Security Engineer</strong>.</li>
-            </ul>
-          </article>
-        </div>
-
-        <div class="grid-2" style="margin-top: 1.35rem;">
-          <article class="card">
-            <h3>Existing Technical Skills &amp; Project Foundation</h3>
-            <ul class="clean-list">
-              <li><strong>Java:</strong> Object-oriented programming (OOP), exception handling, modular backend logic, and structured application design.</li>
-              <li><strong>Flutter (Dart):</strong> Cross-platform mobile app development, state management, and client-server workflow design (applied in <em>UniEats</em>, my campus cafe ordering app).</li>
-              <li><strong>SQL &amp; Relational Databases:</strong> Schema modeling, CRUD transactions, relational integrity, and awareness of SQL injection (SQLi) prevention using parameterized queries.</li>
-              <li><strong>Foundational Network &amp; Cloud Security Concepts:</strong> Zero Trust Network Access (ZTNA), Cloud WAF edge filtering, microsegmentation, and ephemeral cloud object storage (analyzed in our CSA30203 Zellis MOVEit Transfer consulting project).</li>
-            </ul>
-            <div class="tag-cloud">
-              <span class="chip">Java</span>
-              <span class="chip">Flutter / Dart</span>
-              <span class="chip">SQL</span>
-              <span class="chip">Client–Server Architecture</span>
-              <span class="chip">Zero Trust Principles</span>
-              <span class="chip">Git Basics</span>
-            </div>
-          </article>
-
-          <article class="card">
-            <h3>Personal &amp; Transferable Professional Skills</h3>
-            <ul class="clean-list">
-              <li><strong>Structured Problem Solving:</strong> Debugging state, database, and logic issues across mobile and desktop environments during <em>UniEats</em> and my FYP <em>Pandora’s Box (Safe Version)</em>.</li>
-              <li><strong>Teamwork &amp; Collaboration:</strong> Coordinating deliverables and architectural consistency in multi-member software and network security consulting teams.</li>
-              <li><strong>Adaptability &amp; Self-Directed Learning:</strong> Quickly picking up frameworks like Flutter alongside core Java/SQL university modules.</li>
-              <li><strong>Security Mindset:</strong> Building <em>Pandora’s Box (Safe Version)</em> reinforced the importance of safe execution boundaries and controlled system behavior.</li>
-            </ul>
-          </article>
+        <div class="cta-row">
+          <a href="#section-c" class="btn-sharp btn-solid">Read Selected Career ↓</a>
+          <a href="https://www.linkedin.com/in/adam-najmy-042b30454/" target="_blank" rel="noopener noreferrer" class="btn-sharp btn-ghost">LinkedIn Profile ↗</a>
         </div>
       </div>
+
+      <aside class="hero-dossier" aria-label="Student Metadata">
+        <div>
+          <div class="dossier-heading">
+            <span>Student Dossier</span>
+            <span>2026 / MY</span>
+          </div>
+          <ul class="spec-list">
+            <li><span class="spec-key">Name</span><span class="spec-val">Adam Najmy Bin Mohd Azhan</span></li>
+            <li><span class="spec-key">Matric No.</span><span class="spec-val">083418</span></li>
+            <li><span class="spec-key">University</span><span class="spec-val">UniSZA, Terengganu</span></li>
+            <li><span class="spec-key">Programme</span><span class="spec-val">B.CompSc (Software Dev) · SMSKPP</span></li>
+            <li><span class="spec-key">Standing</span><span class="spec-val">Year 3, Semester 5</span></li>
+            <li><span class="spec-key">Core Stack</span><span class="spec-val">Java, Flutter (Dart), SQL</span></li>
+            <li><span class="spec-key">Selected Path</span><span class="spec-val target">Cloud Security Engineer</span></li>
+          </ul>
+        </div>
+      </aside>
     </section>
 
-    <!-- ====================================================================
-         SECTION (b): Career Exploration (3 Security-Related Computing Careers)
-         ==================================================================== -->
-    <section class="section" id="section-b">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">Section (b)</span>
-          <h2 class="section-title">Career Exploration: Three Security-Related Pathways</h2>
-          <p class="section-desc">
-            An investigation of three high-demand computing security roles in Malaysia that align with a Software Development degree: <strong>Cloud Security Engineer</strong>, <strong>DevSecOps Engineer</strong>, and <strong>Application Security (AppSec) Engineer</strong>.
-          </p>
-        </div>
+    <main>
+      <!-- ==================================================================
+           01 / SECTION (a): Academic Background, Interests & Career Direction
+           ================================================================== -->
+      <section class="editorial-section" id="section-a">
+        <aside class="section-rail">
+          <div class="rail-sticky">
+            <div class="rail-index"><span class="num">01 / 08</span> <span>· Section (a)</span></div>
+            <h2 class="rail-title">Academic Background &amp; <em>Direction</em></h2>
+            <p class="rail-note">Who I am, what I have studied so far in SMSKPP at UniSZA, and why cloud infrastructure caught my interest.</p>
+          </div>
+        </aside>
 
-        <div class="filter-bar" role="tablist" aria-label="Filter Career Pathways">
-          <button class="filter-btn active" data-filter="all">Show All 3 Pathways</button>
-          <button class="filter-btn" data-filter="cloud">1. Cloud Security Engineer ★</button>
-          <button class="filter-btn" data-filter="devsecops">2. DevSecOps Engineer</button>
-          <button class="filter-btn" data-filter="appsec">3. Application Security (AppSec) Engineer</button>
-        </div>
+        <div class="section-body">
+          <div class="swiss-grid-2">
+            <article class="cell">
+              <span class="cell-kicker">01.1 // Background</span>
+              <h3>Current Academic Standing</h3>
+              <p>
+                My name is <strong>Adam Najmy Bin Mohd Azhan (083418)</strong>. I am currently in <strong>Year 3, Semester 5</strong> of the Bachelor of Computer Science (Software Development) with Honours programme (<strong>SMSKPP</strong>) at <strong>Universiti Sultan Zainal Abidin (UniSZA)</strong>.
+              </p>
+              <p>
+                Most of my degree up to this point has focused on building working software: writing object-oriented code, structuring relational databases, shipping mobile apps like <strong>UniEats</strong>, and developing my Final Year Project, <strong>Pandora’s Box (Safe Version)</strong>.
+              </p>
+            </article>
 
-        <div class="career-cards-stack">
-          <!-- Career 1: Cloud Security Engineer -->
-          <article class="career-card selected-pathway" data-career="cloud">
-            <div class="career-card-top">
+            <article class="cell">
+              <span class="cell-kicker">01.2 // Direction</span>
+              <h3>Interests, Work Style &amp; Career Goal</h3>
+              <ul class="dash-list">
+                <li><strong>Computing Interests:</strong> Cloud computing platforms (AWS and Azure), mobile-to-cloud backends, and keeping cloud storage and APIs locked down.</li>
+                <li><strong>Work That Interests Me:</strong> Hands-on infrastructure and security engineering. I enjoy configuring systems and understanding how an app talks to servers in production, rather than only styling front-end screens or answering repetitive helpdesk tickets.</li>
+                <li><strong>Initial Career Aspiration:</strong> Start out in a junior cloud or backend/security engineering role in Malaysia after my SMSKPP industrial training, and work my way into a full <strong>Cloud Security Engineer</strong> role.</li>
+              </ul>
+            </article>
+
+            <article class="cell">
+              <span class="cell-kicker">01.3 // Technical Toolkit</span>
+              <h3>Existing Technical Skills</h3>
+              <ul class="dash-list">
+                <li><strong>Java:</strong> Object-oriented programming, modular backend logic, exception handling, and structured application design.</li>
+                <li><strong>Flutter (Dart):</strong> Cross-platform mobile development, handling user sessions, and connecting client interfaces to data tables (used in <em>UniEats</em>).</li>
+                <li><strong>SQL:</strong> Relational table design, joins, CRUD operations, and writing parameterized queries to prevent SQL injection.</li>
+                <li><strong>Security Fundamentals:</strong> Analysing real attack chains, Zero Trust Network Access (ZTNA), Cloud WAF rules, and pre-signed cloud object storage through CSA30203.</li>
+              </ul>
+              <div class="inline-stack">STACK // Java · Flutter · SQL · Git · Client-Server Logic · Zero Trust Basics</div>
+            </article>
+
+            <article class="cell">
+              <span class="cell-kicker">01.4 // Personal Strengths</span>
+              <h3>Transferable Personal Skills</h3>
+              <ul class="dash-list">
+                <li><strong>Practical Debugging:</strong> Tracing bugs across UI state, network calls, and database tables until the root cause is clear.</li>
+                <li><strong>Team Coordination:</strong> Splitting architecture, cost feasibility, and security design work cleanly during multi-member university deliverables.</li>
+                <li><strong>Self-Teaching:</strong> Picking up Flutter and cloud concepts outside lectures whenever a project needed them.</li>
+                <li><strong>Safety-First Habit:</strong> Building the safe version of <em>Pandora’s Box</em> trained me to think early about boundaries and what code should never be allowed to execute.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           02 / SECTION (b): Career Exploration (3 Pathways)
+           ================================================================== -->
+      <section class="editorial-section" id="section-b">
+        <aside class="section-rail">
+          <div class="rail-sticky">
+            <div class="rail-index"><span class="num">02 / 08</span> <span>· Section (b)</span></div>
+            <h2 class="rail-title">Career <em>Exploration</em></h2>
+            <p class="rail-note">Comparing three security-related pathways in Malaysia where a Software Development degree actually helps on day one.</p>
+          </div>
+        </aside>
+
+        <div class="section-body">
+          <div class="spec-filter-bar" role="tablist" aria-label="Filter Career Pathways">
+            <button type="button" class="filter-tab active" data-filter="all">All Pathways (03)</button>
+            <button type="button" class="filter-tab" data-filter="cloud">01. Cloud Security ★</button>
+            <button type="button" class="filter-tab" data-filter="devsecops">02. DevSecOps</button>
+            <button type="button" class="filter-tab" data-filter="appsec">03. AppSec</button>
+          </div>
+
+          <div class="career-dossier-stack">
+            <!-- Pathway 01: Cloud Security Engineer -->
+            <article class="career-dossier featured" data-career="cloud">
+              <div class="career-dossier-head">
+                <h3><span class="dossier-num">Pathway 01 //</span>Cloud Security Engineer</h3>
+                <span class="selected-flag">★ Selected Pathway · Cloud Computing</span>
+              </div>
+
+              <div class="dossier-grid">
+                <div class="dossier-cell">
+                  <h4>Main Responsibilities</h4>
+                  <ul class="dash-list">
+                    <li>Set up and lock down Virtual Private Clouds (VPCs/VNets), private subnets, Security Groups, and Cloud WAF rules.</li>
+                    <li>Manage cloud Identity &amp; Access Management (IAM), MFA, and least-privilege roles for both staff and running services.</li>
+                    <li>Catch misconfigurations early using Cloud Security Posture Management (CSPM), such as public S3 buckets or wide-open ports.</li>
+                    <li>Configure TLS and KMS encryption, and review cloud logs (AWS CloudTrail, GuardDuty, Microsoft Sentinel) for suspicious traffic.</li>
+                  </ul>
+                </div>
+
+                <div class="dossier-cell">
+                  <h4>Technical Skills</h4>
+                  <ul class="dash-list">
+                    <li>Public cloud platforms, primarily <strong>AWS</strong> (including Malaysia’s <code>ap-southeast-5</code> region) and <strong>Microsoft Azure</strong>.</li>
+                    <li>Virtual networking: VPC routing, NACLs, private endpoints, VPNs, and Zero Trust Network Access (ZTNA).</li>
+                    <li>Infrastructure as Code (Terraform, CloudFormation), JSON policy writing, and Python or Bash scripting.</li>
+                    <li>Mapping controls to Malaysia’s PDPA 2024 amendments, Bank Negara’s RMiT guidelines, and ISO 27001.</li>
+                  </ul>
+                </div>
+
+                <div class="dossier-cell">
+                  <h4>Personal &amp; Professional Skills</h4>
+                  <ul class="dash-list">
+                    <li>Clear systems thinking across networks, storage, and application code.</li>
+                    <li>Explaining cloud guardrails to software developers without slowing down their releases.</li>
+                    <li>Staying methodical under pressure when investigating unusual cloud egress alerts.</li>
+                  </ul>
+                </div>
+
+                <div class="dossier-cell">
+                  <h4>Qualifications, Certifications &amp; Industries</h4>
+                  <ul class="dash-list">
+                    <li><strong>Qualification:</strong> Bachelor’s degree in Computer Science, Software Development, IT, or Cybersecurity.</li>
+                    <li><strong>Certifications:</strong> ISC2 CC → CompTIA Security+ / AWS Cloud Practitioner → <strong>AWS Certified Security – Specialty</strong>, <strong>Microsoft AZ-500</strong>, or <strong>ISC2 CCSP</strong>.</li>
+                    <li><strong>Malaysian Industries:</strong> Banks &amp; digital banks (Maybank, CIMB, GXBank, TNG Digital), telcos (TM One, Maxis), GLCs (Petronas Digital), and cloud MNCs in KL, Cyberjaya, and Penang.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="progression-strip">
+                <span class="label">Progression //</span>
+                <span>Junior Cloud / Software Engineer</span>
+                <span class="sep">→</span>
+                <span>Cloud Security Engineer</span>
+                <span class="sep">→</span>
+                <span>Senior Cloud Security Engineer</span>
+                <span class="sep">→</span>
+                <span>Cloud Security Architect</span>
+              </div>
+            </article>
+
+            <!-- Pathway 02: DevSecOps Engineer -->
+            <article class="career-dossier" data-career="devsecops">
+              <div class="career-dossier-head">
+                <h3><span class="dossier-num">Pathway 02 //</span>DevSecOps Engineer</h3>
+                <span class="selected-flag" style="color: var(--ink-muted);">DevOps &amp; Pipeline Automation</span>
+              </div>
+
+              <div class="dossier-grid">
+                <div class="dossier-cell">
+                  <h4>Main Responsibilities</h4>
+                  <ul class="dash-list">
+                    <li>Build automated security checks (SAST, DAST, dependency checks, secret scanning) directly into CI/CD pipelines.</li>
+                    <li>Harden Docker images, Kubernetes clusters (RBAC, pod policies, network rules), and container registries.</li>
+                    <li>Scan Terraform and deployment templates automatically before code reaches production servers.</li>
+                    <li>Work alongside developers so vulnerable packages and leaked keys get fixed before release.</li>
+                  </ul>
+                </div>
+
+                <div class="dossier-cell">
+                  <h4>Technical Skills</h4>
+                  <ul class="dash-list">
+                    <li>CI/CD pipelines: GitHub Actions, GitLab CI, Jenkins.</li>
+                    <li>Containers &amp; orchestration: Docker, Kubernetes (EKS/AKS), Trivy, Helm.</li>
+                    <li>Security &amp; IaC tools: SonarQube, Snyk, Semgrep, OWASP ZAP, Terraform, Checkov.</li>
+                    <li>Linux command line and Python or Bash scripting.</li>
+                  </ul>
+                </div>
+
+                <div class="dossier-cell">
+                  <h4>Personal &amp; Professional Skills</h4>
+                  <ul class="dash-list">
+                    <li>Habit of automating repetitive checks instead of reviewing deployments manually.</li>
+                    <li>Good judgment when tuning scanner alerts so developers are not flooded with false positives.</li>
+                    <li>Willingness to keep up with fast-changing open-source dependencies.</li>
+                  </ul>
+                </div>
+
+                <div class="dossier-cell">
+                  <h4>Qualifications, Certifications &amp; Industries</h4>
+                  <ul class="dash-list">
+                    <li><strong>Qualification:</strong> Bachelor’s degree in Computer Science or Software Engineering.</li>
+                    <li><strong>Certifications:</strong> CKA → <strong>Certified Kubernetes Security Specialist (CKS)</strong>, Practical DevSecOps (CDP), AWS Certified DevOps Engineer.</li>
+                    <li><strong>Malaysian Industries:</strong> Fast-shipping SaaS teams, e-commerce &amp; superapps (Grab, Shopee, Carsome), fintech firms, and regional tech hubs.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="progression-strip">
+                <span class="label">Progression //</span>
+                <span>Junior Developer / DevOps Engineer</span>
+                <span class="sep">→</span>
+                <span>DevSecOps Engineer</span>
+                <span class="sep">→</span>
+                <span>Lead Platform Security Engineer</span>
+                <span class="sep">→</span>
+                <span>DevSecOps Architect</span>
+              </div>
+            </article>
+
+            <!-- Pathway 03: Application Security Engineer -->
+            <article class="career-dossier" data-career="appsec">
+              <div class="career-dossier-head">
+                <h3><span class="dossier-num">Pathway 03 //</span>Application Security (AppSec) Engineer</h3>
+                <span class="selected-flag" style="color: var(--ink-muted);">Software Engineering &amp; Code Security</span>
+              </div>
+
+              <div class="dossier-grid">
+                <div class="dossier-cell">
+                  <h4>Main Responsibilities</h4>
+                  <ul class="dash-list">
+                    <li>Review application source code, run threat-modeling sessions, and test web/mobile APIs for security flaws.</li>
+                    <li>Find and help patch OWASP Top 10 and Mobile/API vulnerabilities (SQLi, broken access control, weak session tokens).</li>
+                    <li>Maintain internal secure-coding guidelines and reusable authentication patterns (OAuth 2.0 / OIDC) for dev squads.</li>
+                    <li>Verify findings from external penetration testers and walk developers through clean fixes.</li>
+                  </ul>
+                </div>
+
+                <div class="dossier-cell">
+                  <h4>Technical Skills</h4>
+                  <ul class="dash-list">
+                    <li>Reading and debugging real application code across Java, Dart/Flutter, JavaScript, Python, and SQL.</li>
+                    <li>Testing tools: Burp Suite, OWASP ZAP, MobSF (for mobile apps), and Postman.</li>
+                    <li>Authentication &amp; crypto basics: TLS, JWT lifecycles, OAuth 2.0, and safe password hashing (Argon2/bcrypt).</li>
+                    <li>Standards: OWASP ASVS and NIST Secure Software Development Framework (SSDF).</li>
+                  </ul>
+                </div>
+
+                <div class="dossier-cell">
+                  <h4>Personal &amp; Professional Skills</h4>
+                  <ul class="dash-list">
+                    <li>Patience for tracing subtle logic bugs and thinking about how someone could abuse a normal feature.</li>
+                    <li>Tactful communication when pointing out bugs in another developer’s code.</li>
+                    <li>Strong professional ethics when handling unpatched vulnerabilities.</li>
+                  </ul>
+                </div>
+
+                <div class="dossier-cell">
+                  <h4>Qualifications, Certifications &amp; Industries</h4>
+                  <ul class="dash-list">
+                    <li><strong>Qualification:</strong> Bachelor’s degree in Computer Science (Software Development) or Cybersecurity.</li>
+                    <li><strong>Certifications:</strong> <strong>ISC2 CSSLP</strong>, PortSwigger Burp Suite Certified Practitioner (BSCP), GIAC GWAPT, OffSec OSWE.</li>
+                    <li><strong>Malaysian Industries:</strong> Commercial banks, payment processors (PayNet, iPay88), local security consultancies (LGMS), and large mobile app companies.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="progression-strip">
+                <span class="label">Progression //</span>
+                <span>Software Developer / Junior Pentester</span>
+                <span class="sep">→</span>
+                <span>AppSec Engineer</span>
+                <span class="sep">→</span>
+                <span>Senior Product Security Engineer</span>
+                <span class="sep">→</span>
+                <span>Principal AppSec Architect / CISO</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           03 / SECTION (c): Selected Career & Relevance to Network Security
+           ================================================================== -->
+      <section class="editorial-section" id="section-c">
+        <aside class="section-rail">
+          <div class="rail-sticky">
+            <div class="rail-index"><span class="num">03 / 08</span> <span>· Section (c)</span></div>
+            <h2 class="rail-title">Selected Career &amp; <em>Network Security</em></h2>
+            <p class="rail-note">Why I picked Cloud Security Engineering and how network security works when there are no physical cables to touch.</p>
+          </div>
+        </aside>
+
+        <div class="section-body">
+          <div class="swiss-grid-3">
+            <article class="cell">
+              <span class="cell-kicker">03.1 // Choice</span>
+              <h3>Why Cloud Security Engineer?</h3>
+              <p>
+                Out of the three roles, I chose <strong>Cloud Security Engineer</strong> because I am genuinely interested in cloud computing itself. AppSec focuses heavily on code audits and DevSecOps focuses mostly on build pipelines, whereas Cloud Security covers the whole live environment: virtual networks, storage, identities, and running apps.
+              </p>
+              <p>
+                Timing in Malaysia is also a major factor. With AWS opening the <strong>Asia Pacific (Malaysia) Region (<code>ap-southeast-5</code>)</strong> in 2024 alongside major Microsoft and Google Cloud investments, local companies need engineers who can secure cloud migrations properly.
+              </p>
+            </article>
+
+            <article class="cell">
+              <span class="cell-kicker">03.2 // Personal Fit</span>
+              <h3>How It Connects to My Interests</h3>
+              <p>
+                When I built <strong>UniEats</strong>, my campus cafe ordering app, writing the Flutter screens was only half the picture. What made me curious was everything happening over the network once a student placed an order: how requests reach a remote server, how user sessions stay private, and how the database avoids exposure.
+              </p>
+              <p>
+                Working on our CSA30203 case study of the <strong>Zellis MOVEit Transfer</strong> breach reinforced that interest. Replacing a vulnerable single server with Cloud WAF, ZTNA, and auto-expiring cloud storage buckets showed me how practical cloud architecture solves real security problems.
+              </p>
+            </article>
+
+            <article class="cell">
+              <span class="cell-kicker">03.3 // Degree Link</span>
+              <h3>Link to My SMSKPP Coursework</h3>
+              <p>My Software Development subjects at UniSZA give me useful context instead of starting from zero:</p>
+              <ul class="dash-list">
+                <li><strong>Java:</strong> Helps me read backend service logic and understand how apps use cloud SDKs.</li>
+                <li><strong>Flutter:</strong> Taught me how mobile clients send tokens and talk to remote HTTPS endpoints.</li>
+                <li><strong>SQL:</strong> Showed me how relational data is structured and why unparameterized queries lead directly to data theft.</li>
+              </ul>
+            </article>
+          </div>
+
+          <!-- Architectural Schematic: Software-Defined Cloud Network Security -->
+          <div class="schematic-box" aria-label="Cloud Network Security Layers">
+            <div class="schematic-header">
+              <span>Fig 01 // Where Network Security Lives Inside a Cloud Environment</span>
+              <span>Software-Defined Perimeter</span>
+            </div>
+            <div class="schematic-stages">
+              <div class="schematic-stage">
+                <span class="stage-id">Layer 01 · Edge</span>
+                <h4>Cloud WAF, DDoS &amp; TLS</h4>
+                <p>Filters malicious HTTP/SQLi requests at the boundary, absorbs DDoS traffic, and enforces encrypted TLS 1.3 connections from mobile or web clients.</p>
+              </div>
+              <div class="schematic-stage">
+                <span class="stage-id">Layer 02 · Identity</span>
+                <h4>ZTNA &amp; Cloud IAM</h4>
+                <p>Replaces broad office VPN access with Zero Trust checks, MFA, short-lived tokens, and strict least-privilege IAM roles per service.</p>
+              </div>
+              <div class="schematic-stage">
+                <span class="stage-id">Layer 03 · VPC Network</span>
+                <h4>Subnet Microsegmentation</h4>
+                <p>Separates public API gateways from private app servers and databases using VPC route tables, stateful Security Groups, and NACLs.</p>
+              </div>
+              <div class="schematic-stage">
+                <span class="stage-id">Layer 04 · Storage &amp; Logs</span>
+                <h4>KMS &amp; Egress Telemetry</h4>
+                <p>Encrypts S3/RDS data with KMS keys and watches VPC Flow Logs so unusual outbound file transfers get flagged and cut off quickly.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiss-grid-2">
+            <article class="cell">
+              <span class="cell-kicker">03.4 // Network Relevance</span>
+              <h3>Where Network Security Fits the Role</h3>
+              <p>
+                In the cloud, you do not plug cables into a firewall rack, yet almost every control is still network security written in software. A Cloud Security Engineer decides which subnets can route to the internet, which ports a microservice accepts, how hybrid VPN or private links connect back to headquarters, and how lateral movement is blocked if one container or web endpoint gets compromised.
+              </p>
+            </article>
+
+            <article class="cell">
+              <span class="cell-kicker">03.5 // Day-to-Day Duties</span>
+              <h3>Specific Security Responsibilities Involved</h3>
+              <ul class="dash-list">
+                <li>Isolating public, private, and database subnets inside VPCs/VNets with strict Security Groups.</li>
+                <li>Configuring Cloud WAF rules, API Gateway authentication, and TLS certificates.</li>
+                <li>Removing hardcoded API keys from code and replacing them with short-lived IAM session roles.</li>
+                <li>Locking down cloud storage buckets (blocking public access, enforcing KMS encryption and signed URLs).</li>
+                <li>Monitoring VPC Flow Logs and keeping data inside approved regions under Malaysia’s PDPA and BNM RMiT rules.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           04 / SECTION (d): Future Prospects and Emerging Developments
+           ================================================================== -->
+      <section class="editorial-section" id="section-d">
+        <aside class="section-rail">
+          <div class="rail-sticky">
+            <div class="rail-index"><span class="num">04 / 08</span> <span>· Section (d)</span></div>
+            <h2 class="rail-title">Future Prospects &amp; <em>Shifts</em></h2>
+            <p class="rail-note">Three trends changing how cloud security works over the next few years, and what I will need to learn for them.</p>
+          </div>
+        </aside>
+
+        <div class="section-body">
+          <div class="swiss-grid-3">
+            <article class="cell">
+              <span class="cell-kicker">Trend 01 // AI &amp; Automation</span>
+              <h3>Automated Cloud Attacks &amp; AI Workloads</h3>
+              <p>
+                <strong>(a) How it changes the career:</strong> Automated bots already scrape GitHub and scan public IP ranges to exploit leaked cloud keys or misconfigured buckets within minutes. Manual monthly audits are too slow, so Cloud Security Engineers increasingly rely on continuous Cloud-Native Application Protection Platforms (CNAPP) and automated fix scripts, while also having to secure company AI models hosted in the cloud.
+              </p>
+              <p>
+                <strong>(b) New knowledge &amp; skills needed:</strong> Writing event-driven auto-remediation functions (Python / AWS Lambda), locking down cloud AI APIs against prompt injection and data leaks, and reading automated anomaly alerts accurately.
+              </p>
+            </article>
+
+            <article class="cell">
+              <span class="cell-kicker">Trend 02 // Zero Trust</span>
+              <h3>Identity-First Networking &amp; Machine Secrets</h3>
+              <p>
+                <strong>(a) How it changes the career:</strong> Classic perimeter firewalls assumed anything inside the private network was safe. Under Zero Trust (NIST SP 800-207), every request between users, APIs, and cloud services must verify its identity. Because API keys, CI/CD runners, and service accounts now outnumber human employees in most clouds, managing machine-to-machine permissions is becoming a huge part of the job.
+              </p>
+              <p>
+                <strong>(b) New knowledge &amp; skills needed:</strong> ZTNA proxy setup, short-lived workload identity federation (OIDC), automatic secret rotation, policy-as-code (OPA / Cedar), and service-to-service mTLS.
+              </p>
+            </article>
+
+            <article class="cell">
+              <span class="cell-kicker">Trend 03 // Malaysia Regulation</span>
+              <h3>Local Cloud Regions &amp; Stricter Malaysian Cyber Laws</h3>
+              <p>
+                <strong>(a) How it changes the career:</strong> With the <strong>AWS Malaysia Region (<code>ap-southeast-5</code>)</strong> live and Malaysia enforcing both the <strong>Cyber Security Act 2024 (Act 854)</strong> under NACSA and the <strong>2024 PDPA amendments</strong> (which introduce mandatory data-breach notifications), more local banks, hospitals, and government agencies are moving sensitive workloads to domestic cloud zones under strict legal scrutiny.
+              </p>
+              <p>
+                <strong>(b) New knowledge &amp; skills needed:</strong> Enforcing region-lock guardrails (AWS Service Control Policies), customer-managed encryption keys (KMS/CloudHSM), and mapping cloud logs directly to NACSA, PDPA, and BNM RMiT audit requirements.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           05 / SECTION (e): Transferable Skills and Competency Gaps
+           ================================================================== -->
+      <section class="editorial-section" id="section-e">
+        <aside class="section-rail">
+          <div class="rail-sticky">
+            <div class="rail-index"><span class="num">05 / 08</span> <span>· Section (e)</span></div>
+            <h2 class="rail-title">Transferable Skills &amp; <em>Gaps</em></h2>
+            <p class="rail-note">Comparing what I can actually do today in Semester 5 against real Malaysian Cloud Security job postings.</p>
+          </div>
+        </aside>
+
+        <div class="section-body">
+          <div class="swiss-grid-2">
+            <div class="cell">
+              <span class="cell-kicker">05.1 // What Transfers</span>
+              <h3>My Current Advantage from SMSKPP</h3>
+              <p>
+                Because I come from Software Development, code is not a black box to me. Writing Java classes, connecting Flutter screens in <em>UniEats</em>, and building SQL tables means I understand how apps handle data and where developers accidentally leave openings. Our CSA30203 consulting project also gave me a clear conceptual picture of how WAF, ZTNA, and cloud buckets fit together.
+              </p>
+            </div>
+            <div class="cell">
+              <span class="cell-kicker">05.2 // Where I Fall Short Today</span>
+              <h3>Honest Assessment of My Gaps</h3>
+              <p>
+                Looking at real Cloud Security listings on JobStreet and LinkedIn Malaysia, my biggest shortfall is direct, hands-on cloud operations. I have designed cloud security solutions on paper, yet I still have very limited live practice configuring AWS VPC subnets, writing strict JSON IAM policies, deploying with Terraform, or reading CloudTrail logs, and I hold zero industry certifications so far.
+              </p>
+            </div>
+          </div>
+
+          <div class="ledger-wrap">
+            <table class="ledger-table" aria-label="Skills and Competency Gaps Table">
+              <thead>
+                <tr>
+                  <th>Career Requirement</th>
+                  <th>My Current Capability</th>
+                  <th>Evidence</th>
+                  <th>Gap</th>
+                  <th>Improvement Needed</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Object-Oriented &amp; App Programming</strong></td>
+                  <td>Intermediate</td>
+                  <td>UniSZA Java modules &amp; Year 3 FYP <em>Pandora’s Box (Safe Version)</em></td>
+                  <td><span class="gap-tag minor">Minor</span></td>
+                  <td>Pick up Python and Bash scripting for cloud security automation tasks.</td>
+                </tr>
+                <tr>
+                  <td><strong>Client-Server &amp; Mobile API Workflows</strong></td>
+                  <td>Intermediate</td>
+                  <td>Built <em>UniEats</em> cafe ordering app in Flutter</td>
+                  <td><span class="gap-tag minor">Minor</span></td>
+                  <td>Practice securing cloud API Gateways, JWT expiry rules, and mobile TLS checks.</td>
+                </tr>
+                <tr>
+                  <td><strong>Database Design &amp; Query Safety</strong></td>
+                  <td>Intermediate</td>
+                  <td>SQL coursework, <em>UniEats</em> tables &amp; CSA30203 SQLi remediation work</td>
+                  <td><span class="gap-tag minor">Minor</span></td>
+                  <td>Learn managed cloud database security (RDS private subnets, KMS encryption, IAM DB auth).</td>
+                </tr>
+                <tr>
+                  <td><strong>Network Security &amp; Zero Trust Concepts</strong></td>
+                  <td>Foundational – Intermediate</td>
+                  <td>CSA30203 coursework &amp; <em>Zellis MOVEit</em> 3-Layer Zero Trust report</td>
+                  <td><span class="gap-tag moderate">Moderate</span></td>
+                  <td>Translate architecture diagrams into real VPC subnet tables, Security Groups, and NACLs.</td>
+                </tr>
+                <tr>
+                  <td><strong>Public Cloud Platforms &amp; IAM (AWS / Azure)</strong></td>
+                  <td>Beginner</td>
+                  <td>Studied pre-signed S3/Blob models in CSA30203; minimal live console setup</td>
+                  <td><span class="gap-tag major">Major</span></td>
+                  <td>Build hands-on labs in AWS Free Tier (<code>ap-southeast-5</code>) and write least-privilege IAM policies.</td>
+                </tr>
+                <tr>
+                  <td><strong>Infrastructure as Code (IaC) &amp; Containers</strong></td>
+                  <td>Beginner</td>
+                  <td>Manual local builds in Java/Flutter IDEs; no Terraform or Docker security yet</td>
+                  <td><span class="gap-tag major">Major</span></td>
+                  <td>Learn Docker basics, Terraform provisioning, and automated misconfiguration checks (Checkov).</td>
+                </tr>
+                <tr>
+                  <td><strong>Cloud Logging, Monitoring &amp; Compliance</strong></td>
+                  <td>Beginner</td>
+                  <td>Researched GDPR/ICO &amp; SOC egress alerts for CSA30203</td>
+                  <td><span class="gap-tag major">Major</span></td>
+                  <td>Practice enabling AWS CloudTrail, VPC Flow Logs, GuardDuty, and PDPA/RMiT audit checks.</td>
+                </tr>
+                <tr>
+                  <td><strong>Teamwork, Debugging &amp; Communication</strong></td>
+                  <td>Intermediate – Strong</td>
+                  <td>Group consulting deliverables in CSA30203 &amp; FYP milestone reviews</td>
+                  <td><span class="gap-tag minor">Minor</span></td>
+                  <td>Document my technical labs clearly on GitHub so recruiters can verify my work.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           06 / SECTION (f): Personal Career Development Plan
+           ================================================================== -->
+      <section class="editorial-section" id="section-f">
+        <aside class="section-rail">
+          <div class="rail-sticky">
+            <div class="rail-index"><span class="num">06 / 08</span> <span>· Section (f)</span></div>
+            <h2 class="rail-title">Personal Career <em>Plan</em></h2>
+            <p class="rail-note">An 18-month plan built around a realistic student budget, my remaining semesters at UniSZA, and industrial training.</p>
+          </div>
+        </aside>
+
+        <div class="section-body">
+          <div class="swiss-grid-3">
+            <div class="cell">
+              <span class="cell-kicker">06.1 // Skills &amp; Labs</span>
+              <h3>What &amp; How I Will Learn</h3>
+              <ul class="dash-list">
+                <li><strong>Focus Skills:</strong> AWS IAM &amp; VPC setup, Python scripting, Terraform basics, API hardening, and cloud log analysis.</li>
+                <li><strong>Practical Labs:</strong> AWS Skill Builder free modules, AWS Free Tier sandboxes, and the free <em>flaws.cloud</em> cloud security CTF.</li>
+              </ul>
+            </div>
+
+            <div class="cell">
+              <span class="cell-kicker">06.2 // Credentials</span>
+              <h3>Courses, Certs &amp; Internship</h3>
+              <ul class="dash-list">
+                <li><strong>Free Entry Cert:</strong> ISC2 Certified in Cybersecurity (CC) via ISC2’s One Million free training &amp; exam programme.</li>
+                <li><strong>Cloud Cert:</strong> AWS Certified Cloud Practitioner (with student discount) before graduation.</li>
+                <li><strong>Experience:</strong> Apply for cloud, DevSecOps, or security engineering placements for my SMSKPP Industrial Training.</li>
+              </ul>
+            </div>
+
+            <div class="cell">
+              <span class="cell-kicker">06.3 // Portfolio &amp; Network</span>
+              <h3>Building Proof of Work</h3>
+              <ul class="dash-list">
+                <li><strong>Project Upgrades:</strong> Add a cloud-secured backend to <em>UniEats</em> and document the safety architecture of <em>Pandora’s Box (Safe Version)</em>.</li>
+                <li><strong>Professional Habits:</strong> Join AWS User Group Malaysia online/KL meetups and post short lab write-ups on GitHub and LinkedIn.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="ledger-wrap">
+            <table class="ledger-table" aria-label="18-Month Career Development Plan Table">
+              <thead>
+                <tr>
+                  <th>Goal</th>
+                  <th>Action</th>
+                  <th>Expected Evidence</th>
+                  <th>Timeline</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>1. Build Core Security &amp; Cloud Foundations</strong></td>
+                  <td>Complete ISC2’s free <em>Certified in Cybersecurity (CC)</em> self-paced course alongside <em>AWS Skill Builder: Cloud Essentials &amp; Security Fundamentals</em>.</td>
+                  <td>ISC2 CC badge / exam pass and AWS Skill Builder completion transcripts on LinkedIn.</td>
+                  <td>Months 1 – 3<br /><small>(Sem 5 – Sem Break)</small></td>
+                </tr>
+                <tr>
+                  <td><strong>2. Practice Live AWS VPC, IAM &amp; Bucket Security</strong></td>
+                  <td>Open an AWS Free Tier account (with root MFA &amp; zero-spend billing alerts), build a public/private VPC with KMS-encrypted S3 storage, and complete <em>flaws.cloud</em> levels 1–6.</td>
+                  <td>GitHub repo containing VPC network diagram, custom JSON IAM policies, and lab notes.</td>
+                  <td>Months 2 – 5<br /><small>(Sem Break – Sem 6)</small></td>
+                </tr>
+                <tr>
+                  <td><strong>3. Harden <em>UniEats</em> with Secure Cloud Controls</strong></td>
+                  <td>Update <em>UniEats</em> (Flutter + SQL) to use short-lived auth tokens, strict role checks on order endpoints, parameterized cloud DB queries, and API rate limits.</td>
+                  <td>Updated <em>UniEats</em> repository with a "Cloud Security Architecture" README section.</td>
+                  <td>Months 4 – 6<br /><small>(Semester 6)</small></td>
+                </tr>
+                <tr>
+                  <td><strong>4. Document Security Boundaries in My FYP</strong></td>
+                  <td>Formalize and test input validation, safe execution limits, and error handling inside my SMSKPP FYP, <em>Pandora’s Box (Safe Version)</em>.</td>
+                  <td>Security validation chapter in my FYP report and working demonstration for UniSZA assessors.</td>
+                  <td>Months 4 – 9<br /><small>(Sem 6 – FYP Submission)</small></td>
+                </tr>
+                <tr>
+                  <td><strong>5. Learn Terraform &amp; Automated Misconfiguration Checks</strong></td>
+                  <td>Write basic Terraform templates for my AWS VPC lab and wire up a GitHub Actions check using Checkov to flag insecure ports or public buckets automatically.</td>
+                  <td>Public GitHub Actions pipeline run logs showing caught and fixed cloud misconfigurations.</td>
+                  <td>Months 7 – 10<br /><small>(Pre-Internship)</small></td>
+                </tr>
+                <tr>
+                  <td><strong>6. Earn AWS Certification &amp; Complete Internship</strong></td>
+                  <td>Pass the <em>AWS Certified Cloud Practitioner (CLF-C02)</em> exam and complete my SMSKPP Industrial Training with a Malaysian cloud, fintech, or security team.</td>
+                  <td>AWS Cloud Practitioner certificate, internship logbook, and updated technical CV.</td>
+                  <td>Months 10 – 15<br /><small>(Final Sem / Internship)</small></td>
+                </tr>
+                <tr>
+                  <td><strong>7. Prepare for Graduate Cloud Security Roles</strong></td>
+                  <td>Attend at least three AWS User Group Malaysia or OWASP Malaysia sessions, start studying for <em>AWS Security – Specialty</em>, and apply for junior cloud/security roles.</td>
+                  <td>Portfolio of 3+ documented cloud labs, active LinkedIn connections, and graduate interviews.</td>
+                  <td>Months 15 – 18<br /><small>(Graduation)</small></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           07 / SECTION (g): Personal Reflection
+           ================================================================== -->
+      <section class="editorial-section" id="section-g">
+        <aside class="section-rail">
+          <div class="rail-sticky">
+            <div class="rail-index"><span class="num">07 / 08</span> <span>· Section (g)</span></div>
+            <h2 class="rail-title">Personal <em>Reflection</em></h2>
+            <p class="rail-note">What putting this portfolio together clarified for me about cloud security and my own readiness.</p>
+          </div>
+        </aside>
+
+        <div class="section-body">
+          <div class="reflection-ledger">
+            <article class="reflection-row">
+              <div class="q-num">Q.01</div>
               <div>
-                <span class="pill emerald" style="margin-bottom: 0.4rem;">★ My Selected Pathway · Cloud Computing Area</span>
-                <h3>1. Cloud Security Engineer</h3>
+                <h3>What did I learn about my selected career?</h3>
+                <p>
+                  Before reading through real Malaysian job descriptions for this assignment, I half-assumed big cloud providers like AWS or Microsoft handled most of the security behind the scenes. Digging into the <strong>Shared Responsibility Model</strong> cleared that up fast: AWS protects the physical data centers in Malaysia’s <code>ap-southeast-5</code> region, while the customer’s engineer is responsible for almost every mistake that actually causes breaches, from overly broad IAM permissions to exposed storage buckets and unsegmented VPCs. I also noticed how much employers value people who can automate fixes in code rather than just clicking around dashboards.
+                </p>
               </div>
-              <span class="pill">Kuala Lumpur · Cyberjaya · Penang</span>
-            </div>
+            </article>
 
-            <div class="career-details-grid">
-              <div class="detail-block">
-                <h4>Main Responsibilities</h4>
-                <ul class="clean-list">
-                  <li>Design and enforce secure Virtual Private Cloud (VPC/VNet) architectures, subnet isolation, Security Groups, and Cloud WAF rules.</li>
-                  <li>Manage cloud Identity &amp; Access Management (IAM), Role-Based Access Control (RBAC), MFA, and least-privilege service roles.</li>
-                  <li>Operate Cloud Security Posture Management (CSPM) to detect misconfigurations (e.g., exposed S3/Blob storage buckets or permissive ports).</li>
-                  <li>Configure encryption in transit (TLS 1.3) and at rest (KMS), and monitor cloud audit logs (AWS CloudTrail, GuardDuty, Microsoft Sentinel).</li>
-                </ul>
-              </div>
-
-              <div class="detail-block">
-                <h4>Technical Skills Required</h4>
-                <ul class="clean-list">
-                  <li>Public cloud platforms: <strong>AWS</strong> (dominant in Malaysia with <code>ap-southeast-5</code>), <strong>Microsoft Azure</strong>, or Google Cloud.</li>
-                  <li>Cloud networking: VPC routing, NACLs, private endpoints, VPN/Direct Connect, Zero Trust Network Access (ZTNA).</li>
-                  <li>Infrastructure as Code (IaC) &amp; scripting: Terraform, CloudFormation, Python/Bash, and JSON/YAML policy authoring.</li>
-                  <li>Cloud compliance mapping: Malaysia PDPA (Amendment) 2024, BNM RMiT, ISO/IEC 27001, CIS Cloud Benchmarks.</li>
-                </ul>
-              </div>
-
-              <div class="detail-block">
-                <h4>Personal &amp; Professional Skills</h4>
-                <ul class="clean-list">
-                  <li>Architectural systems thinking (understanding how apps, networks, and identities interact in shared-responsibility clouds).</li>
-                  <li>Clear cross-team communication to guide software developers without blocking deployment velocity.</li>
-                  <li>Calm analytical judgment during cloud alert triage and incident containment.</li>
-                </ul>
-              </div>
-
-              <div class="detail-block">
-                <h4>Relevant Qualifications, Certifications &amp; Industries</h4>
-                <ul class="clean-list">
-                  <li><strong>Degree:</strong> B.CompSc / Software Engineering / IT / Cybersecurity.</li>
-                  <li><strong>Certifications:</strong> ISC2 CC → CompTIA Security+ / AWS Cloud Practitioner → <strong>AWS Certified Security – Specialty</strong>, <strong>Microsoft AZ-500</strong>, <strong>ISC2 CCSP</strong>.</li>
-                  <li><strong>Malaysian Industries:</strong> Banking &amp; Fintech (Maybank, CIMB, TNG Digital, GrabFin), Cloud &amp; Tech MNCs, Telcos (TM One, Maxis, CelcomDigi), GLCs ( Petronas Digital), and Healthcare SaaS.</li>
-                </ul>
-              </div>
-            </div>
-
-            <div class="progression-track">
-              <strong style="color: var(--accent-cyan); margin-right: 0.3rem;">Career Progression:</strong>
-              <span class="prog-step">Junior Cloud / Dev Engineer</span>
-              <span class="prog-arrow">→</span>
-              <span class="prog-step">Cloud Security Engineer</span>
-              <span class="prog-arrow">→</span>
-              <span class="prog-step">Senior Cloud Security Engineer</span>
-              <span class="prog-arrow">→</span>
-              <span class="prog-step">Principal Cloud Security Architect / Head of Cloud Security</span>
-            </div>
-          </article>
-
-          <!-- Career 2: DevSecOps Engineer -->
-          <article class="career-card" data-career="devsecops">
-            <div class="career-card-top">
+            <article class="reflection-row">
+              <div class="q-num">Q.02</div>
               <div>
-                <span class="pill indigo" style="margin-bottom: 0.4rem;">DevOps General Area</span>
-                <h3>2. DevSecOps Engineer</h3>
+                <h3>How has my understanding of network security changed?</h3>
+                <p>
+                  Early in university, "network security" sounded to me like configuring physical Cisco routers and hardware firewalls in a server room, which felt pretty distant from Software Development. Taking <strong>CSA30203</strong> and investigating the <strong>Zellis MOVEit Transfer</strong> attack changed how I look at it. In modern cloud systems, network boundaries are defined in software: Cloud WAF rules at the edge, ZTNA identity checks, private VPC subnets, and outbound traffic alerts. Every API route or database connection I write in an app is effectively part of that network perimeter.
+                </p>
               </div>
-              <span class="pill">Automation &amp; CI/CD Pipelines</span>
-            </div>
+            </article>
 
-            <div class="career-details-grid">
-              <div class="detail-block">
-                <h4>Main Responsibilities</h4>
-                <ul class="clean-list">
-                  <li>Embed automated security gates (SAST, DAST, Software Composition Analysis, secret scanning) directly into CI/CD pipelines.</li>
-                  <li>Harden Docker container images, Kubernetes clusters (RBAC, network policies, pod security), and artifact registries.</li>
-                  <li>Automate Infrastructure-as-Code (IaC) security checks before cloud resources are provisioned.</li>
-                  <li>Collaborate with developers and operations teams to patch dependency vulnerabilities rapidly ("Shift-Left" security).</li>
-                </ul>
-              </div>
-
-              <div class="detail-block">
-                <h4>Technical Skills Required</h4>
-                <ul class="clean-list">
-                  <li>CI/CD orchestration: GitHub Actions, GitLab CI, Jenkins.</li>
-                  <li>Containers &amp; orchestration: Docker, Kubernetes (EKS/AKS), Helm, Trivy.</li>
-                  <li>Automated scanning &amp; IaC: SonarQube, Snyk, Semgrep, OWASP ZAP, Terraform, Checkov.</li>
-                  <li>Linux systems administration and Python / Bash automation scripting.</li>
-                </ul>
-              </div>
-
-              <div class="detail-block">
-                <h4>Personal &amp; Professional Skills</h4>
-                <ul class="clean-list">
-                  <li>Automation-first mindset—turning repetitive manual checks into reliable pipeline code.</li>
-                  <li>Empathy for developer workflows (minimizing false-positive friction in pull requests).</li>
-                  <li>Fast adaptability to rapidly evolving open-source tooling and supply-chain advisories.</li>
-                </ul>
-              </div>
-
-              <div class="detail-block">
-                <h4>Relevant Qualifications, Certifications &amp; Industries</h4>
-                <ul class="clean-list">
-                  <li><strong>Degree:</strong> B.CompSc (Software Development / Software Engineering).</li>
-                  <li><strong>Certifications:</strong> Certified Kubernetes Application Developer / Administrator (CKA) → <strong>Certified Kubernetes Security Specialist (CKS)</strong>, Practical DevSecOps (CDP), AWS DevOps Engineer.</li>
-                  <li><strong>Malaysian Industries:</strong> High-release SaaS startups, E-commerce &amp; Superapps (Shopee, Grab, Carsome), Digital Banks (GXBank, Boost Bank), and IT Consulting hubs.</li>
-                </ul>
-              </div>
-            </div>
-
-            <div class="progression-track">
-              <strong style="color: var(--accent-cyan); margin-right: 0.3rem;">Career Progression:</strong>
-              <span class="prog-step">Junior Software / DevOps Engineer</span>
-              <span class="prog-arrow">→</span>
-              <span class="prog-step">DevSecOps Engineer</span>
-              <span class="prog-arrow">→</span>
-              <span class="prog-step">Lead Platform &amp; DevSecOps Engineer</span>
-              <span class="prog-arrow">→</span>
-              <span class="prog-step">DevSecOps Architect / VP of Platform Security</span>
-            </div>
-          </article>
-
-          <!-- Career 3: Application Security (AppSec) Engineer -->
-          <article class="career-card" data-career="appsec">
-            <div class="career-card-top">
+            <article class="reflection-row">
+              <div class="q-num">Q.03</div>
               <div>
-                <span class="pill amber" style="margin-bottom: 0.4rem;">Software Engineering General Area</span>
-                <h3>3. Application Security (AppSec) Engineer</h3>
+                <h3>Which of my existing skills could help me enter this career?</h3>
+                <p>
+                  My practical coding background in <strong>Java, Flutter, and SQL</strong> gives me a solid starting point. Having built <strong>UniEats</strong> and worked on <strong>Pandora’s Box (Safe Version)</strong>, I already know how client apps send requests, how relational tables store user data, and how easy it is for a rushed developer to hardcode a key or skip an authorization check. Pairing that builder mindset with teamwork from our UniSZA group projects will make it much easier to work alongside engineering teams when I step into a junior cloud role.
+                </p>
               </div>
-              <span class="pill">Secure SDLC &amp; Code Defense</span>
-            </div>
+            </article>
 
-            <div class="career-details-grid">
-              <div class="detail-block">
-                <h4>Main Responsibilities</h4>
-                <ul class="clean-list">
-                  <li>Conduct secure source-code reviews, architectural threat modeling, and API vulnerability assessments across web and mobile apps.</li>
-                  <li>Validate and remediate OWASP Top 10 &amp; OWASP Mobile/API Top 10 flaws (SQLi, broken object-level authorization, insecure auth tokens).</li>
-                  <li>Define internal secure coding standards, authentication blueprints (OAuth 2.0 / OIDC), and input-validation libraries for engineering squads.</li>
-                  <li>Triage penetration test and bug-bounty findings, coaching developers on root-cause code fixes.</li>
-                </ul>
+            <article class="reflection-row">
+              <div class="q-num">Q.04</div>
+              <div>
+                <h3>What is my most important competency gap?</h3>
+                <p>
+                  Honestly, my biggest gap is <strong>hands-on public cloud infrastructure and IAM experience</strong>. Up through Semester 5, my priority in SMSKPP has been getting my Java and Flutter projects working reliably on local environments, not deploying them inside a hardened AWS VPC or writing Terraform scripts. Seeing that gap clearly now is actually helpful because I still have Semester 6 and my industrial training ahead of me to get real console practice rather than finding out at graduation.
+                </p>
               </div>
+            </article>
 
-              <div class="detail-block">
-                <h4>Technical Skills Required</h4>
-                <ul class="clean-list">
-                  <li>Fluency in reading and debugging production languages (Java, Dart/Flutter, JavaScript/TypeScript, Python, SQL).</li>
-                  <li>Web/mobile interception &amp; testing: Burp Suite, OWASP ZAP, MobSF (Mobile Security Framework), Postman.</li>
-                  <li>Applied cryptography &amp; auth protocols: TLS/mTLS, JWT, OAuth 2.0, password hashing (Argon2/bcrypt).</li>
-                  <li>Frameworks: OWASP ASVS (Application Security Verification Standard) and NIST SSDF.</li>
-                </ul>
+            <article class="reflection-row">
+              <div class="q-num">Q.05</div>
+              <div>
+                <h3>What is the first action I am personally committed to taking?</h3>
+                <p>
+                  <strong>My first concrete step this month:</strong> Register for ISC2’s free <strong>Certified in Cybersecurity (CC)</strong> training alongside <strong>AWS Skill Builder’s Cloud Essentials</strong>, and set up an <strong>AWS Free Tier account</strong> (locked down immediately with root MFA and a zero-spend billing alert) to configure my very first isolated VPC and private S3 bucket—then push the notes and policy files to my GitHub repository.
+                </p>
               </div>
+            </article>
+          </div>
+        </div>
+      </section>
 
-              <div class="detail-block">
-                <h4>Personal &amp; Professional Skills</h4>
-                <ul class="clean-list">
-                  <li>Attention to subtle logic flaws and edge-case attacker behavior.</li>
-                  <li>Constructive mentorship—explaining vulnerabilities to fellow software developers with actionable code patches rather than vague warnings.</li>
-                  <li>Ethical integrity when handling zero-day or pre-patch application flaws.</li>
-                </ul>
-              </div>
+      <!-- ==================================================================
+           08 / SECTION (h): Supporting Evidence and References
+           ================================================================== -->
+      <section class="editorial-section" id="section-h" style="border-bottom: none;">
+        <aside class="section-rail">
+          <div class="rail-sticky">
+            <div class="rail-index"><span class="num">08 / 08</span> <span>· Section (h)</span></div>
+            <h2 class="rail-title">Evidence &amp; <em>References</em></h2>
+            <p class="rail-note">Real projects, profile links, Malaysian job-market benchmarks, and APA 7th sources backing this portfolio.</p>
+          </div>
+        </aside>
 
-              <div class="detail-block">
-                <h4>Relevant Qualifications, Certifications &amp; Industries</h4>
-                <ul class="clean-list">
-                  <li><strong>Degree:</strong> B.CompSc (Software Development) or Cybersecurity.</li>
-                  <li><strong>Certifications:</strong> <strong>ISC2 CSSLP</strong> (Certified Secure Software Lifecycle Professional), GIAC GWAPT, PortSwigger Burp Suite Certified Practitioner (BSCP), OffSec OSWE.</li>
-                  <li><strong>Malaysian Industries:</strong> Commercial Banks, Payment Gateways (PayNet, iPay88), Cybersecurity Consultancies (LGMS, CyberSecurity Malaysia partners), and Mobile App Enterprises.</li>
-                </ul>
-              </div>
+        <div class="section-body">
+          <span class="cell-kicker">08.1 // Portfolio Evidence Ledger</span>
+          <div class="evidence-index">
+            <div class="evidence-item">
+              <span class="ev-code">EV / 01</span>
+              <span class="ev-title">LinkedIn Profile</span>
+              <span class="ev-desc">
+                Verified student &amp; professional profile for Adam Najmy Bin Mohd Azhan (UniSZA · SMSKPP).
+                <a href="https://www.linkedin.com/in/adam-najmy-042b30454/" target="_blank" rel="noopener noreferrer">linkedin.com/in/adam-najmy-042b30454 ↗</a>
+              </span>
             </div>
 
-            <div class="progression-track">
-              <strong style="color: var(--accent-cyan); margin-right: 0.3rem;">Career Progression:</strong>
-              <span class="prog-step">Software Developer / Junior Pentester</span>
-              <span class="prog-arrow">→</span>
-              <span class="prog-step">Application Security Engineer</span>
-              <span class="prog-arrow">→</span>
-              <span class="prog-step">Senior Product Security Engineer</span>
-              <span class="prog-arrow">→</span>
-              <span class="prog-step">Principal AppSec Architect / CISO</span>
+            <div class="evidence-item">
+              <span class="ev-code">EV / 02</span>
+              <span class="ev-title">Pandora’s Box (Safe Ver.)</span>
+              <span class="ev-desc">
+                Year 3 SMSKPP Final Year Project at UniSZA. Demonstrates structured application logic, controlled execution boundaries, and safe software engineering practices.
+              </span>
             </div>
-          </article>
-        </div>
-      </div>
-    </section>
 
-    <!-- ====================================================================
-         SECTION (c): My Selected Career and Its Relevance to Network Security
-         ==================================================================== -->
-    <section class="section" id="section-c">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">Section (c)</span>
-          <h2 class="section-title">My Selected Career: Cloud Security Engineer &amp; Network Security Relevance</h2>
-          <p class="section-desc">
-            Why I chose <strong>Cloud Security Engineering</strong> over purely code-level or pipeline-only tracks, how it connects to my SMSKPP software background, and why network security sits at the core of cloud defense.
-          </p>
-        </div>
-
-        <div class="grid-3">
-          <article class="card highlight-cyan">
-            <h3>Why I Selected Cloud Security</h3>
-            <p>
-              I chose <strong>Cloud Security Engineer</strong> because I have a strong personal interest in cloud computing—specifically how global-scale systems host, connect, and protect modern software—combined with huge local momentum in Malaysia following the 2024 launch of the <strong>AWS Asia Pacific (Malaysia) Region (<code>ap-southeast-5</code>)</strong> and major Azure/Google Cloud investments.
-            </p>
-            <p>
-              Compared to pure AppSec (mostly code review) or pure DevSecOps (mostly build pipelines), Cloud Security lets me work across the full cloud architecture: virtual networks, identity perimeters, storage, and application workloads.
-            </p>
-          </article>
-
-          <article class="card highlight-indigo">
-            <h3>Connection to My Interests</h3>
-            <p>
-              While developing <strong>UniEats</strong> (my campus cafe ordering app), I became fascinated by what happens <em>beyond</em> the mobile screen—how orders, user sessions, and menu databases travel across networks to a remote backend and remain available and private.
-            </p>
-            <p>
-              Similarly, our CSA30203 consulting project on the <strong>Zellis MOVEit Transfer breach</strong> showed me how replacing fragile on-premise servers with cloud-native controls (Cloud WAF, ZTNA, and ephemeral AWS S3 / Azure Blob storage) transforms business resilience.
-            </p>
-          </article>
-
-          <article class="card highlight-emerald">
-            <h3>Connection to My SMSKPP Background</h3>
-            <p>
-              My UniSZA <strong>Software Development (SMSKPP)</strong> coursework directly supports cloud security rather than competing with it:
-            </p>
-            <ul class="clean-list">
-              <li><strong>Java:</strong> Helps me understand microservice backends, API authentication logic, and programmatic cloud SDKs.</li>
-              <li><strong>Flutter:</strong> Gives me firsthand perspective on how mobile clients consume cloud APIs, tokens, and TLS endpoints.</li>
-              <li><strong>SQL:</strong> Grounds my understanding of cloud database access controls, encryption, and preventing SQL injection exfiltration.</li>
-            </ul>
-          </article>
-        </div>
-
-        <!-- Visual Cloud Network Security Architecture Diagram -->
-        <div class="arch-diagram">
-          <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem;">
-            <h3 style="font-size: 1.15rem;">Where Network Security Meets Cloud Security Engineering</h3>
-            <span class="pill">Software-Defined Cloud Perimeter</span>
-          </div>
-          <p style="color: var(--text-secondary); font-size: 0.92rem; margin-top: 0.4rem;">
-            In cloud computing, physical routers and firewall appliances become <strong>software-defined network controls</strong>. Every cloud breach—from exposed storage buckets to lateral movement across subnets—is fundamentally a network &amp; access boundary problem:
-          </p>
-          <div class="arch-layers">
-            <div class="arch-layer">
-              <span class="layer-num">Layer 1 · Edge &amp; Transit</span>
-              <h4>Cloud WAF, DDoS &amp; TLS</h4>
-              <p>Inspects inbound HTTPS requests for SQLi/XSS payloads, mitigates DDoS spikes, and enforces TLS 1.3 encryption in transit between clients (e.g., Flutter apps) and cloud APIs.</p>
+            <div class="evidence-item">
+              <span class="ev-code">EV / 03</span>
+              <span class="ev-title">UniEats Ordering App</span>
+              <span class="ev-desc">
+                Campus cafe mobile ordering application built with Flutter and SQL, handling user accounts, menu data, and order flows; serves as my baseline project for cloud API hardening.
+              </span>
             </div>
-            <div class="arch-layer">
-              <span class="layer-num">Layer 2 · Identity Perimeter</span>
-              <h4>ZTNA &amp; Cloud IAM</h4>
-              <p>Replaces implicit VPN trust with Zero Trust Network Access (ZTNA), MFA, OAuth2/OIDC tokens, and least-privilege IAM roles per user and workload.</p>
+
+            <div class="evidence-item">
+              <span class="ev-code">EV / 04</span>
+              <span class="ev-title">CSA30203 Zero Trust Case</span>
+              <span class="ev-desc">
+                Group network security solution report on the 2023 Zellis MOVEit Transfer SQLi breach, proposing Cloud WAF, ZTNA proxy + SSO, ephemeral AWS S3 / Azure Blob links, and microsegmentation.
+              </span>
             </div>
-            <div class="arch-layer">
-              <span class="layer-num">Layer 3 · Virtual Network</span>
-              <h4>VPC Microsegmentation</h4>
-              <p>Isolates public API gateways from private compute and database subnets using VPC routing tables, stateful Security Groups, NACLs, and private endpoints.</p>
+
+            <div class="evidence-item">
+              <span class="ev-code">EV / 05</span>
+              <span class="ev-title">MY Job Market Survey</span>
+              <span class="ev-desc">
+                Review of Malaysian Cloud Security Engineer listings (KL &amp; Cyberjaya) showing recurring demand for AWS/Azure IAM, VPC isolation, CSPM, Terraform, and PDPA/BNM RMiT compliance.
+                <a href="https://my.jobstreet.com/cloud-security-engineer-jobs" target="_blank" rel="noopener noreferrer">JobStreet MY ↗</a> ·
+                <a href="https://www.linkedin.com/jobs/search/?keywords=Cloud%20Security%20Engineer&location=Malaysia" target="_blank" rel="noopener noreferrer">LinkedIn Jobs MY ↗</a>
+              </span>
             </div>
-            <div class="arch-layer">
-              <span class="layer-num">Layer 4 · Data &amp; Telemetry</span>
-              <h4>KMS, CSPM &amp; Flow Logs</h4>
-              <p>Locks down S3/RDS storage with KMS encryption &amp; signed URLs while monitoring VPC Flow Logs and egress traffic to halt unauthorized data exfiltration.</p>
+
+            <div class="evidence-item">
+              <span class="ev-code">EV / 06</span>
+              <span class="ev-title">Certification Syllabi</span>
+              <span class="ev-desc">
+                Official training &amp; exam requirements referenced in my 18-month plan:
+                <a href="https://www.isc2.org/landing/1mcc" target="_blank" rel="noopener noreferrer">ISC2 CC (1M Free) ↗</a> ·
+                <a href="https://skillbuilder.aws/" target="_blank" rel="noopener noreferrer">AWS Skill Builder ↗</a> ·
+                <a href="https://aws.amazon.com/certification/certified-security-specialty/" target="_blank" rel="noopener noreferrer">AWS Security Specialty ↗</a> ·
+                <a href="https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/" target="_blank" rel="noopener noreferrer">Microsoft AZ-500 ↗</a>
+              </span>
             </div>
           </div>
+
+          <span class="cell-kicker">08.2 // References (APA 7th Edition)</span>
+          <ol class="apa-list">
+            <li>
+              <span class="apa-num">[01]</span>
+              <span>Amazon Web Services. (2024, August 22). <em>AWS launches infrastructure region in Malaysia (ap-southeast-5)</em>. About Amazon. <a href="https://www.aboutamazon.com/news/aws/aws-launches-infrastructure-region-in-malaysia" target="_blank" rel="noopener noreferrer">https://www.aboutamazon.com/news/aws/aws-launches-infrastructure-region-in-malaysia</a></span>
+            </li>
+            <li>
+              <span class="apa-num">[02]</span>
+              <span>Amazon Web Services. (2024). <em>Shared responsibility model</em>. AWS Cloud Security. <a href="https://aws.amazon.com/compliance/shared-responsibility-model/" target="_blank" rel="noopener noreferrer">https://aws.amazon.com/compliance/shared-responsibility-model/</a></span>
+            </li>
+            <li>
+              <span class="apa-num">[03]</span>
+              <span>Bank Negara Malaysia. (2020). <em>Risk management in technology (RMiT) policy document</em>. Central Bank of Malaysia. <a href="https://www.bnm.gov.my/regulations/fsp" target="_blank" rel="noopener noreferrer">https://www.bnm.gov.my/regulations/fsp</a></span>
+            </li>
+            <li>
+              <span class="apa-num">[04]</span>
+              <span>Cloud Security Alliance. (2023). <em>Cloud controls matrix (CCM) v4</em>. <a href="https://cloudsecurityalliance.org/research/cloud-controls-matrix" target="_blank" rel="noopener noreferrer">https://cloudsecurityalliance.org/research/cloud-controls-matrix</a></span>
+            </li>
+            <li>
+              <span class="apa-num">[05]</span>
+              <span>Cybersecurity and Infrastructure Security Agency (CISA). (2023). <em>Zero Trust Maturity Model (Version 2.0)</em>. <a href="https://www.cisa.gov/zero-trust-maturity-model" target="_blank" rel="noopener noreferrer">https://www.cisa.gov/zero-trust-maturity-model</a></span>
+            </li>
+            <li>
+              <span class="apa-num">[06]</span>
+              <span>Government of Malaysia. (2024). <em>Cyber Security Act 2024 (Act 854)</em>. National Cyber Security Agency (NACSA). <a href="https://www.nacsa.gov.my/" target="_blank" rel="noopener noreferrer">https://www.nacsa.gov.my/</a></span>
+            </li>
+            <li>
+              <span class="apa-num">[07]</span>
+              <span>Government of Malaysia. (2024). <em>Personal Data Protection (Amendment) Act 2024</em>. Department of Personal Data Protection Malaysia (JPDP). <a href="https://www.pdp.gov.my/" target="_blank" rel="noopener noreferrer">https://www.pdp.gov.my/</a></span>
+            </li>
+            <li>
+              <span class="apa-num">[08]</span>
+              <span>ISC2. (2024). <em>ISC2 cybersecurity workforce study</em>. International Information System Security Certification Consortium. <a href="https://www.isc2.org/Insights/2024/10/ISC2-2024-Cybersecurity-Workforce-Study" target="_blank" rel="noopener noreferrer">https://www.isc2.org/Insights/2024/10/ISC2-2024-Cybersecurity-Workforce-Study</a></span>
+            </li>
+            <li>
+              <span class="apa-num">[09]</span>
+              <span>Open Worldwide Application Security Project (OWASP). (2023). <em>OWASP API Security Top 10</em>. <a href="https://owasp.org/www-project-api-security/" target="_blank" rel="noopener noreferrer">https://owasp.org/www-project-api-security/</a></span>
+            </li>
+            <li>
+              <span class="apa-num">[10]</span>
+              <span>Rose, S., Borchert, O., Mitchell, S., &amp; Connelly, S. (2020). <em>Zero trust architecture</em> (NIST Special Publication 800-207). National Institute of Standards and Technology. <a href="https://doi.org/10.6028/NIST.SP.800-207" target="_blank" rel="noopener noreferrer">https://doi.org/10.6028/NIST.SP.800-207</a></span>
+            </li>
+          </ol>
         </div>
+      </section>
+    </main>
 
-        <article class="card">
-          <h3>Core Network &amp; Security Responsibilities of a Cloud Security Engineer</h3>
-          <div class="grid-2" style="margin-top: 0.75rem;">
-            <ul class="clean-list">
-              <li><strong>Virtual Network Design &amp; Microsegmentation:</strong> Architecting isolated public, private, and data tiers inside VPCs/VNets so an application compromise cannot move laterally to core databases.</li>
-              <li><strong>Edge Filtering &amp; API Protection:</strong> Deploying Cloud WAF virtual patching, rate limiting, and API Gateway authentication to stop unauthenticated exploits at the network edge.</li>
-              <li><strong>Secure Hybrid &amp; Service Connectivity:</strong> Enforcing encrypted IPsec VPNs, AWS PrivateLink / Direct Connect, and mutual TLS (mTLS) between distributed services.</li>
-            </ul>
-            <ul class="clean-list">
-              <li><strong>Zero-Standing-Privilege IAM &amp; Access Governance:</strong> Eliminating hardcoded API keys in mobile/backend code in favor of short-lived IAM session tokens and RBAC.</li>
-              <li><strong>Cloud Network Telemetry &amp; Incident Containment:</strong> Analyzing VPC Flow Logs, DNS logs, and egress anomalies to isolate compromised cloud instances in minutes without shutting down entire businesses.</li>
-              <li><strong>Regulatory Data Residency Enforcement:</strong> Ensuring sensitive Malaysian personal and financial data stays encrypted within approved regions under <strong>PDPA 2024</strong>, <strong>BNM RMiT</strong>, and <strong>NACSA</strong> mandates.</li>
-            </ul>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- ====================================================================
-         SECTION (d): Future Prospects and Emerging Developments
-         ==================================================================== -->
-    <section class="section" id="section-d">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">Section (d)</span>
-          <h2 class="section-title">Future Prospects &amp; Emerging Developments</h2>
-          <p class="section-desc">
-            Three major technological and regulatory shifts reshaping Cloud Security Engineering in Malaysia and globally—and the new security competencies I must prepare for.
-          </p>
-        </div>
-
-        <div class="grid-3">
-          <!-- Development 1 -->
-          <article class="card highlight-cyan">
-            <span class="pill" style="margin-bottom: 0.7rem;">Development 1 · AI &amp; Automation</span>
-            <h3>AI-Driven Cloud Threats &amp; Autonomous CNAPP Defense</h3>
-            <p>
-              <strong>(a) How it will change my career:</strong> Attackers increasingly use AI to scan cloud APIs, discover exposed credentials in seconds, and chain cloud misconfigurations automatically. Meanwhile, Cloud Security Engineers are shifting from manual console audits to managing unified, AI-assisted <em>Cloud-Native Application Protection Platforms (CNAPP)</em> and automated remediation playbooks—and must now also secure enterprise AI/LLM workloads hosted in the cloud.
-            </p>
-            <p>
-              <strong>(b) New skills &amp; knowledge needed:</strong> Event-driven security automation (serverless Python/Lambda auto-remediation), securing cloud AI endpoints against prompt injection and training-data leakage (OWASP Top 10 for LLM), and interpreting behavioral anomaly telemetry.
-            </p>
-          </article>
-
-          <!-- Development 2 -->
-          <article class="card highlight-indigo">
-            <span class="pill indigo" style="margin-bottom: 0.7rem;">Development 2 · Zero Trust &amp; Identity</span>
-            <h3>Zero Trust Cloud Networking &amp; Non-Human Identity Security</h3>
-            <p>
-              <strong>(a) How it will change my career:</strong> Traditional perimeter firewalls and static corporate VPNs are being retired in favor of continuous, per-request verification (NIST SP 800-207). In modern cloud environments, machine identities (API tokens, CI/CD runners, microservice roles) outnumber human users by more than 10-to-1, making identity-aware networking the primary cloud battleground.
-            </p>
-            <p>
-              <strong>(b) New skills &amp; knowledge needed:</strong> ZTNA proxy architecture, workload identity federation (OIDC/SPIFFE), automated secret rotation, fine-grained policy-as-code (Open Policy Agent / AWS Cedar), and service-mesh mTLS microsegmentation.
-            </p>
-          </article>
-
-          <!-- Development 3 -->
-          <article class="card highlight-emerald">
-            <span class="pill emerald" style="margin-bottom: 0.7rem;">Development 3 · Sovereign Cloud &amp; Regulation</span>
-            <h3>Hyperscale Malaysia Cloud Expansion &amp; Stricter Cyber Laws</h3>
-            <p>
-              <strong>(a) How it will change my career:</strong> The launch of the <strong>AWS Malaysia Region (<code>ap-southeast-5</code>)</strong> alongside Malaysia’s <strong>Cyber Security Act 2024 (Act 854)</strong> and <strong>Personal Data Protection (Amendment) Act 2024</strong> (mandatory breach notifications and heavier penalties) is accelerating local cloud migration across regulated sectors—turning compliance-as-code into a core engineering duty rather than a yearly paperwork check.
-            </p>
-            <p>
-              <strong>(b) New skills &amp; knowledge needed:</strong> Cloud data residency guardrails (AWS Organizations Service Control Policies), automated compliance auditing against NACSA NCII / BNM RMiT controls, and customer-managed cryptographic key lifecycles (BYOK / CloudHSM).
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ====================================================================
-         SECTION (e): My Transferable Skills and Competency Gaps
-         ==================================================================== -->
-    <section class="section" id="section-e">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">Section (e)</span>
-          <h2 class="section-title">My Transferable Skills &amp; Competency Gaps</h2>
-          <p class="section-desc">
-            An honest evaluation comparing my current Semester 5 SMSKPP capabilities against real Malaysian Cloud Security Engineer job requirements advertised on JobStreet and LinkedIn Malaysia.
-          </p>
-        </div>
-
-        <div class="grid-2" style="margin-bottom: 1.25rem;">
-          <div class="card">
-            <h3>Where My Software Development Skills Transfer Well</h3>
-            <p>
-              Unlike candidates entering cybersecurity without a coding background, my hands-on experience in <strong>Java, Flutter, and SQL</strong> means I already understand how applications authenticate users, structure database queries, handle network requests, and fail when inputs or permissions are mishandled. Combined with my team consulting work in <strong>CSA30203</strong>, I have a solid conceptual grasp of Zero Trust and layered defense.
-            </p>
-          </div>
-          <div class="card">
-            <h3>Honest Summary of My Core Competency Gaps</h3>
-            <p>
-              While I can build working software like <em>UniEats</em> and <em>Pandora’s Box (Safe Version)</em>, my hands-on experience with <strong>live public cloud consoles (AWS/Azure), production IAM policy authoring, VPC network configuration, Infrastructure-as-Code (Terraform), and cloud SIEM/CSPM monitoring</strong> is still at a beginner stage—and I currently hold no industry cloud or security certifications yet.
-            </p>
-          </div>
-        </div>
-
-        <div class="table-wrap">
-          <table aria-label="Transferable Skills and Competency Gaps Comparison Table">
-            <thead>
-              <tr>
-                <th>Career Requirement (Cloud Security Engineer)</th>
-                <th>My Current Capability</th>
-                <th>Concrete Evidence</th>
-                <th>Gap Level</th>
-                <th>Improvement Needed</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>Application &amp; Object-Oriented Programming</strong></td>
-                <td>Intermediate</td>
-                <td>SMSKPP Java modules at UniSZA; ongoing Year 3 FYP <em>Pandora’s Box (Safe Version)</em></td>
-                <td><span class="gap-badge gap-minor">Minor</span></td>
-                <td>Add Python &amp; Bash scripting for cloud security automation and AWS Lambda auto-remediation.</td>
-              </tr>
-              <tr>
-                <td><strong>Mobile / Client-to-Backend Integration</strong></td>
-                <td>Intermediate</td>
-                <td>Developed <em>UniEats</em> (campus cafe ordering app) using Flutter &amp; relational data workflows</td>
-                <td><span class="gap-badge gap-minor">Minor</span></td>
-                <td>Implement hardened cloud API Gateways, short-lived OAuth2/JWT tokens, and mobile TLS security checks.</td>
-              </tr>
-              <tr>
-                <td><strong>Database Management &amp; Data Protection</strong></td>
-                <td>Intermediate</td>
-                <td>SQL coursework, <em>UniEats</em> database design &amp; CSA30203 SQLi parameterized-query analysis</td>
-                <td><span class="gap-badge gap-minor">Minor</span></td>
-                <td>Practice securing managed cloud databases (AWS RDS / Firebase Security Rules, KMS encryption, private subnets).</td>
-              </tr>
-              <tr>
-                <td><strong>Network Security &amp; Zero Trust Principles</strong></td>
-                <td>Foundational – Intermediate</td>
-                <td>CSA30203 coursework &amp; <em>Zellis MOVEit</em> 3-Layer Zero Trust solution (Cloud WAF, ZTNA, microsegmentation)</td>
-                <td><span class="gap-badge gap-moderate">Moderate</span></td>
-                <td>Move from architectural diagrams to hands-on VPC subnetting, Security Groups, NACLs, and packet/flow-log analysis.</td>
-              </tr>
-              <tr>
-                <td><strong>Public Cloud Platforms &amp; IAM (AWS / Azure)</strong></td>
-                <td>Beginner</td>
-                <td>Conceptual design of ephemeral S3/Blob signed URLs in CSA30203; limited live AWS console configuration</td>
-                <td><span class="gap-badge gap-major">Major</span></td>
-                <td>Build live workloads in AWS Free Tier (<code>ap-southeast-5</code>), write least-privilege JSON IAM policies, and enforce MFA/RBAC.</td>
-              </tr>
-              <tr>
-                <td><strong>Infrastructure as Code (IaC) &amp; Cloud DevSecOps</strong></td>
-                <td>Beginner</td>
-                <td>Local IDE builds for Java &amp; Flutter projects; no production Terraform or CI/CD security gates yet</td>
-                <td><span class="gap-badge gap-major">Major</span></td>
-                <td>Learn Docker basics, Terraform provisioning, and automated IaC/secret scanning (Checkov / GitHub Actions).</td>
-              </tr>
-              <tr>
-                <td><strong>Cloud Threat Detection, Logging &amp; Compliance</strong></td>
-                <td>Beginner</td>
-                <td>Analyzed GDPR/ICO &amp; SOC egress alerting in CSA30203 case report</td>
-                <td><span class="gap-badge gap-major">Major</span></td>
-                <td>Gain hands-on practice with AWS CloudTrail, GuardDuty, VPC Flow Logs, and Malaysia PDPA 2024 / BNM RMiT checklists.</td>
-              </tr>
-              <tr>
-                <td><strong>Teamwork, Problem Solving &amp; Communication</strong></td>
-                <td>Intermediate – Strong</td>
-                <td>Multi-member CSA30203 security consulting infographic &amp; defence; FYP supervision milestones</td>
-                <td><span class="gap-badge gap-minor">Minor</span></td>
-                <td>Publish clear cloud architecture documentation and incident runbooks on GitHub &amp; LinkedIn.</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <!-- ====================================================================
-         SECTION (f): My Personal Career Development Plan
-         ==================================================================== -->
-    <section class="section" id="section-f">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">Section (f)</span>
-          <h2 class="section-title">My Personal Career Development Plan (18-Month Roadmap)</h2>
-          <p class="section-desc">
-            A realistic, student-budget action plan bridging Semester 5 at UniSZA through Year 3 Semester 6, Industrial Training (Internship), and entry into Malaysia’s cloud security workforce.
-          </p>
-        </div>
-
-        <div class="grid-3" style="margin-bottom: 1.35rem;">
-          <div class="card">
-            <h3>Skills &amp; Learning Activities</h3>
-            <ul class="clean-list">
-              <li><strong>Core Skills to Develop:</strong> AWS VPC &amp; IAM security, Python cloud scripting, Terraform IaC, API/backend hardening, and cloud log monitoring.</li>
-              <li><strong>Learning Activities:</strong> AWS Skill Builder labs, ISC2 self-paced modules, and cloud CTF challenges (<em>flaws.cloud</em> &amp; <em>flaws2.cloud</em>).</li>
-            </ul>
-          </div>
-          <div class="card">
-            <h3>Certifications &amp; Practical Experience</h3>
-            <ul class="clean-list">
-              <li><strong>Step 1 Cert (Free):</strong> ISC2 Certified in Cybersecurity (CC) — free training &amp; exam under ISC2 One Million program.</li>
-              <li><strong>Step 2 Cert:</strong> AWS Certified Cloud Practitioner (CLF-C02), progressing toward AWS Security – Specialty post-graduation.</li>
-              <li><strong>Practical Experience:</strong> Target a Cloud / DevSecOps / Cybersecurity Internship in KL or Cyberjaya during SMSKPP Industrial Training.</li>
-            </ul>
-          </div>
-          <div class="card">
-            <h3>Portfolio &amp; Professional Activities</h3>
-            <ul class="clean-list">
-              <li><strong>Portfolio Projects:</strong> Re-architect <em>UniEats</em> onto a secured cloud backend + integrate strong security boundaries in my FYP <em>Pandora’s Box (Safe Version)</em>.</li>
-              <li><strong>Community &amp; Networking:</strong> Join AWS User Group Malaysia &amp; OWASP Malaysia sessions; document every cloud lab on GitHub and LinkedIn.</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="table-wrap">
-          <table aria-label="Personal Career Development Plan Roadmap Table">
-            <thead>
-              <tr>
-                <th>Goal</th>
-                <th>Concrete Action</th>
-                <th>Expected Evidence</th>
-                <th>Timeline</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>1. Establish Core Cybersecurity &amp; Cloud Fundamentals</strong></td>
-                <td>Enroll in ISC2’s free <em>Certified in Cybersecurity (CC)</em> course and complete <em>AWS Skill Builder: AWS Cloud Essentials</em> &amp; <em>AWS Security Fundamentals</em>.</td>
-                <td>ISC2 CC completion badge / exam pass &amp; AWS Skill Builder digital transcripts on LinkedIn.</td>
-                <td>Months 1 – 3<br /><small>(Sem 5 – Sem Break)</small></td>
-              </tr>
-              <tr>
-                <td><strong>2. Gain Hands-On AWS IAM, VPC &amp; Storage Security Skills</strong></td>
-                <td>Set up a secured AWS Free Tier lab (with MFA &amp; billing alerts); configure a multi-tier VPC (public/private subnets, Security Groups, KMS-encrypted S3 with pre-signed URLs) and solve <em>flaws.cloud</em> levels 1–6.</td>
-                <td>GitHub repository with VPC architecture diagram, JSON IAM least-privilege policies, and lab write-up.</td>
-                <td>Months 2 – 5<br /><small>(Sem Break – Sem 6)</small></td>
-              </tr>
-              <tr>
-                <td><strong>3. Cloud-Harden Existing Software Project (<em>UniEats</em>)</strong></td>
-                <td>Upgrade <em>UniEats</em> (Flutter + SQL) with token-based authentication, strict backend authorization rules, parameterized cloud DB queries, and HTTPS API rate limiting.</td>
-                <td>Updated <em>UniEats</em> Cloud-Secured case study + threat model published in my GitHub portfolio.</td>
-                <td>Months 4 – 6<br /><small>(Semester 6)</small></td>
-              </tr>
-              <tr>
-                <td><strong>4. Embed Security Engineering into Final Year Project</strong></td>
-                <td>Document and validate safe execution boundaries, input sanitization, and access controls inside my SMSKPP FYP <em>Pandora’s Box (Safe Version)</em>.</td>
-                <td>Dedicated "Security Architecture &amp; Validation" chapter in FYP thesis + live demo during UniSZA FYP evaluation.</td>
-                <td>Months 4 – 9<br /><small>(Sem 6 – FYP Completion)</small></td>
-              </tr>
-              <tr>
-                <td><strong>5. Learn Infrastructure as Code (IaC) &amp; Automated Scanning</strong></td>
-                <td>Learn Terraform fundamentals and build a GitHub Actions workflow running Checkov / Trivy to detect cloud misconfigurations automatically on every commit.</td>
-                <td>Public GitHub repo showing passing/failing DevSecOps IaC security pipeline runs.</td>
-                <td>Months 7 – 10<br /><small>(Pre-Internship)</small></td>
-              </tr>
-              <tr>
-                <td><strong>6. Earn Cloud Certification &amp; Complete Cloud/Security Internship</strong></td>
-                <td>Sit for the <em>AWS Certified Cloud Practitioner</em> exam (using AWS Educate student discount) and complete SMSKPP Industrial Training with a Malaysian cloud, fintech, or MSSP team.</td>
-                <td>AWS Certified Cloud Practitioner credential + Industrial Training supervisor evaluation &amp; updated CV.</td>
-                <td>Months 10 – 15<br /><small>(Final Sem / Internship)</small></td>
-              </tr>
-              <tr>
-                <td><strong>7. Launch Career &amp; Engage Malaysian Cloud Security Community</strong></td>
-                <td>Attend at least 3 AWS User Group Malaysia / OWASP Malaysia events, connect with local cloud engineers on LinkedIn, and begin <em>AWS Certified Security – Specialty (SCS-C02)</em> prep while applying for graduate roles.</td>
-                <td>Active LinkedIn technical posts, tailored Cloud Security CV, and graduate job interviews in KL / Cyberjaya.</td>
-                <td>Months 15 – 18<br /><small>(Graduation Transition)</small></td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <!-- ====================================================================
-         SECTION (g): Personal Reflection
-         ==================================================================== -->
-    <section class="section" id="section-g">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">Section (g)</span>
-          <h2 class="section-title">Personal Reflection &amp; Commitment</h2>
-          <p class="section-desc">
-            An honest reflection on how exploring Malaysia’s cloud security career landscape reshaped my perspective as a Year 3 Software Development student.
-          </p>
-        </div>
-
-        <div class="reflection-grid">
-          <article class="reflection-item">
-            <h3>1. What did I learn about my selected career?</h3>
-            <p>
-              Before researching Cloud Security Engineering in depth, I assumed cloud security was mostly handled automatically by cloud providers like AWS or Microsoft. Through this exploration, I learned about the <strong>Cloud Shared Responsibility Model</strong>: while AWS secures the physical data centers in Malaysia’s <code>ap-southeast-5</code> region, the customer’s Cloud Security Engineer is responsible for almost everything that causes real breaches—IAM permissions, VPC subnet boundaries, storage bucket policies, encryption keys, and API gateways. I also discovered that employers on JobStreet and LinkedIn Malaysia strongly value engineers who can read code and automate security rather than only clicking through dashboards.
-            </p>
-          </article>
-
-          <article class="reflection-item">
-            <h3>2. How has my understanding of network security changed?</h3>
-            <p>
-              Earlier in my degree, I pictured network security purely as physical hardware—cables, office routers, and perimeter firewall boxes in a server room. Taking <strong>CSA30203</strong> and analyzing the <strong>Zellis MOVEit Transfer</strong> incident completely changed that view. Today, network security is software-defined and identity-centric: a single unpatched web endpoint can expose multi-tenant data unless edge filtering (Cloud WAF), Zero Trust Network Access (ZTNA), VPC microsegmentation, and egress monitoring work together as layers. As a software developer, I now realize every API endpoint or database connection I write is itself a network security boundary.
-            </p>
-          </article>
-
-          <article class="reflection-item">
-            <h3>3. Which of my existing skills could help me enter this career?</h3>
-            <p>
-              My strongest springboard is my practical software development stack—<strong>Java, Flutter, and SQL</strong>—backed by real projects like <strong>UniEats</strong> and <strong>Pandora’s Box (Safe Version)</strong>. Because I have built client-server applications myself, I understand how mobile apps authenticate, how relational queries are constructed, and why developers sometimes take shortcuts that introduce vulnerabilities. Combined with my collaborative problem-solving experience in UniSZA group projects, this developer empathy will help me transition into junior cloud or security engineering roles and communicate effectively with software teams.
-            </p>
-          </article>
-
-          <article class="reflection-item">
-            <h3>4. What is my most important competency gap?</h3>
-            <p>
-              Being completely honest with myself, my biggest gap is <strong>hands-on public cloud infrastructure and IAM/network configuration experience</strong>. Up to Semester 5, my focus in SMSKPP has been making sure my Java and Flutter applications compile and function properly, rather than deploying them into hardened AWS VPC architectures, writing least-privilege IAM policies, or provisioning infrastructure with Terraform. Acknowledging this gap now—while I still have Semester 6 and Industrial Training ahead of me—gives me a clear window to close it before graduating.
-            </p>
-          </article>
-
-          <article class="reflection-item commit-box">
-            <h3>5. What is the first action I am personally committed to taking?</h3>
-            <p>
-              <strong>My immediate 30-day commitment:</strong> This month, I am registering for the free <strong>ISC2 Certified in Cybersecurity (CC)</strong> training pathway alongside <strong>AWS Skill Builder’s Cloud &amp; Security Fundamentals</strong>, and opening a locked-down <strong>AWS Free Tier account</strong> (with root MFA and zero-spend billing alarms enabled) to build my first isolated VPC and least-privilege S3 bucket lab—documenting the setup step-by-step on my GitHub and LinkedIn profile.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ====================================================================
-         SECTION (h): Supporting Evidence and References
-         ==================================================================== -->
-    <section class="section" id="section-h">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">Section (h)</span>
-          <h2 class="section-title">Supporting Evidence &amp; References</h2>
-          <p class="section-desc">
-            Verifiable academic projects, professional profile, Malaysian job-market benchmarks, certification pathways, and credible APA references supporting this e-portfolio.
-          </p>
-        </div>
-
-        <h3 style="margin-bottom: 1rem; font-size: 1.2rem;">Part 1 · Personal Profile, Academic Projects &amp; Market Evidence</h3>
-        <div class="grid-3" style="margin-bottom: 2rem;">
-          <article class="card highlight-cyan">
-            <span class="pill" style="margin-bottom: 0.6rem;">Professional Profile</span>
-            <h3>LinkedIn &amp; Academic Identity</h3>
-            <p>
-              <strong>Adam Najmy Bin Mohd Azhan</strong><br />
-              B.CompSc (Software Development) (SMSKPP), Year 3 Sem 5, UniSZA (Matric: <code>083418</code>).
-            </p>
-            <p>
-              <a href="https://www.linkedin.com/in/adam-najmy-042b30454/" target="_blank" rel="noopener noreferrer">
-                → View Verified LinkedIn Profile (adam-najmy-042b30454) ↗
-              </a>
-            </p>
-          </article>
-
-          <article class="card highlight-indigo">
-            <span class="pill indigo" style="margin-bottom: 0.6rem;">Project Evidence 1 · FYP</span>
-            <h3>Pandora’s Box (Safe Version)</h3>
-            <p>
-              <strong>Year 3 Final Year Project (UniSZA):</strong> Designed and developed with deliberate safety constraints and controlled execution boundaries—demonstrating disciplined software engineering, risk awareness, and structured Java/application logic.
-            </p>
-          </article>
-
-          <article class="card highlight-emerald">
-            <span class="pill emerald" style="margin-bottom: 0.6rem;">Project Evidence 2 · Mobile + DB</span>
-            <h3>UniEats (Cafe Ordering App)</h3>
-            <p>
-              <strong>Flutter &amp; SQL Application:</strong> Built a campus cafe ordering workflow managing user sessions, menu items, and order transactions—serving as my practical testbed for cloud API authentication and backend data security.
-            </p>
-          </article>
-
-          <article class="card">
-            <span class="pill amber" style="margin-bottom: 0.6rem;">Project Evidence 3 · CSA30203</span>
-            <h3>Zellis MOVEit 3-Layer Zero Trust Cloud Solution</h3>
-            <p>
-              <strong>Network Security Consulting Report:</strong> Co-authored an entrepreneurial cloud remediation architecture combining Cloud WAF, ZTNA proxy + SSO, ephemeral AWS S3 / Azure Blob pre-signed storage, and VPC microsegmentation to counter CVE-2023-34362 SQLi exfiltration.
-            </p>
-          </article>
-
-          <article class="card">
-            <span class="pill rose" style="margin-bottom: 0.6rem;">Malaysian Job Market Evidence</span>
-            <h3>JobStreet &amp; LinkedIn MY Role Benchmarks</h3>
-            <p>
-              <strong>Surveyed Roles (KL &amp; Cyberjaya):</strong> Malaysian postings for <em>Cloud Security Engineer</em> (Banking, Telco, &amp; MNC hubs) consistently require: (1) AWS/Azure IAM &amp; VPC security, (2) CSPM &amp; S3/Blob hardening, (3) Terraform/Python automation, and (4) PDPA / BNM RMiT compliance—with mid-to-senior compensation reaching RM 8,000–RM 18,000+/month.
-            </p>
-            <p style="font-size: 0.84rem;">
-              <a href="https://my.jobstreet.com/cloud-security-engineer-jobs" target="_blank" rel="noopener noreferrer">Browse Live JobStreet MY Listings ↗</a> ·
-              <a href="https://www.linkedin.com/jobs/search/?keywords=Cloud%20Security%20Engineer&location=Malaysia" target="_blank" rel="noopener noreferrer">LinkedIn MY Jobs ↗</a>
-            </p>
-          </article>
-
-          <article class="card">
-            <span class="pill" style="margin-bottom: 0.6rem;">Training &amp; Certification Evidence</span>
-            <h3>Official Certification Pathways</h3>
-            <ul class="clean-list" style="font-size: 0.86rem;">
-              <li><a href="https://www.isc2.org/landing/1mcc" target="_blank" rel="noopener noreferrer">ISC2 Certified in Cybersecurity (1M Free Program) ↗</a></li>
-              <li><a href="https://skillbuilder.aws/" target="_blank" rel="noopener noreferrer">AWS Skill Builder &amp; Cloud Practitioner (CLF-C02) ↗</a></li>
-              <li><a href="https://aws.amazon.com/certification/certified-security-specialty/" target="_blank" rel="noopener noreferrer">AWS Certified Security – Specialty (SCS-C02) ↗</a></li>
-              <li><a href="https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/" target="_blank" rel="noopener noreferrer">Microsoft Certified: Azure Security Engineer (AZ-500) ↗</a></li>
-            </ul>
-          </article>
-        </div>
-
-        <h3 style="margin-bottom: 1rem; font-size: 1.2rem;">Part 2 · References (APA 7th Edition)</h3>
-        <ol class="ref-list">
-          <li>
-            <strong>[1]</strong> Amazon Web Services. (2024, August 22). <em>AWS launches infrastructure region in Malaysia (ap-southeast-5) with US$6.2 billion (RM29.2 billion) investment plan through 2038</em>. About Amazon. <a href="https://www.aboutamazon.com/news/aws/aws-launches-infrastructure-region-in-malaysia" target="_blank" rel="noopener noreferrer">https://www.aboutamazon.com/news/aws/aws-launches-infrastructure-region-in-malaysia</a>
-          </li>
-          <li>
-            <strong>[2]</strong> Amazon Web Services. (2024). <em>Shared responsibility model</em>. AWS Cloud Security. <a href="https://aws.amazon.com/compliance/shared-responsibility-model/" target="_blank" rel="noopener noreferrer">https://aws.amazon.com/compliance/shared-responsibility-model/</a>
-          </li>
-          <li>
-            <strong>[3]</strong> Bank Negara Malaysia. (2020). <em>Risk management in technology (RMiT) policy document</em>. Central Bank of Malaysia. <a href="https://www.bnm.gov.my/regulations/fsp" target="_blank" rel="noopener noreferrer">https://www.bnm.gov.my/regulations/fsp</a>
-          </li>
-          <li>
-            <strong>[4]</strong> Cloud Security Alliance. (2023). <em>Cloud controls matrix (CCM) v4 &amp; security guidance for critical areas of focus in cloud computing</em>. <a href="https://cloudsecurityalliance.org/research/cloud-controls-matrix" target="_blank" rel="noopener noreferrer">https://cloudsecurityalliance.org/research/cloud-controls-matrix</a>
-          </li>
-          <li>
-            <strong>[5]</strong> Cybersecurity and Infrastructure Security Agency (CISA). (2023). <em>Zero Trust Maturity Model (Version 2.0)</em>. U.S. Department of Homeland Security. <a href="https://www.cisa.gov/zero-trust-maturity-model" target="_blank" rel="noopener noreferrer">https://www.cisa.gov/zero-trust-maturity-model</a>
-          </li>
-          <li>
-            <strong>[6]</strong> Government of Malaysia. (2024). <em>Cyber Security Act 2024 (Act 854)</em>. National Cyber Security Agency (NACSA). <a href="https://www.nacsa.gov.my/" target="_blank" rel="noopener noreferrer">https://www.nacsa.gov.my/</a>
-          </li>
-          <li>
-            <strong>[7]</strong> Government of Malaysia. (2024). <em>Personal Data Protection (Amendment) Act 2024</em>. Department of Personal Data Protection Malaysia (JPDP). <a href="https://www.pdp.gov.my/" target="_blank" rel="noopener noreferrer">https://www.pdp.gov.my/</a>
-          </li>
-          <li>
-            <strong>[8]</strong> ISC2. (2024). <em>ISC2 cybersecurity workforce study: Navigating workforce demand in an era of AI and cloud adoption</em>. International Information System Security Certification Consortium. <a href="https://www.isc2.org/Insights/2024/10/ISC2-2024-Cybersecurity-Workforce-Study" target="_blank" rel="noopener noreferrer">https://www.isc2.org/Insights/2024/10/ISC2-2024-Cybersecurity-Workforce-Study</a>
-          </li>
-          <li>
-            <strong>[9]</strong> Open Worldwide Application Security Project (OWASP). (2023). <em>OWASP API Security Top 10 &amp; OWASP Top 10 Web Application Security Risks</em>. <a href="https://owasp.org/www-project-api-security/" target="_blank" rel="noopener noreferrer">https://owasp.org/www-project-api-security/</a>
-          </li>
-          <li>
-            <strong>[10]</strong> Rose, S., Borchert, O., Mitchell, S., &amp; Connelly, S. (2020). <em>Zero trust architecture</em> (NIST Special Publication 800-207). National Institute of Standards and Technology. <a href="https://doi.org/10.6028/NIST.SP.800-207" target="_blank" rel="noopener noreferrer">https://doi.org/10.6028/NIST.SP.800-207</a>
-          </li>
-        </ol>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container">
-      <p>
-        <strong>Adam Najmy Bin Mohd Azhan (083418)</strong> · B.CompSc (Software Development) (SMSKPP), Year 3 Semester 5 · Universiti Sultan Zainal Abidin (UniSZA)
-      </p>
-      <p style="margin-top: 0.35rem;">
-        CSA30203 Special Topics in Computer Network Security — Individual Career E-Portfolio ·
-        <a href="https://www.linkedin.com/in/adam-najmy-042b30454/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-      </p>
-    </div>
-  </footer>
+    <footer class="colophon">
+      <span>ADAM NAJMY BIN MOHD AZHAN · MATRIC 083418 · UNISZA (SMSKPP)</span>
+      <span>CSA30203 INDIVIDUAL E-PORTFOLIO · <a href="https://github.com/AdamNajmy/csa30203-eportfolio" target="_blank" rel="noopener noreferrer">GITHUB REPOSITORY ↗</a></span>
+    </footer>
+  </div>
 
   <script src="script.js"></script>
 </body>
